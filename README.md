@@ -32,13 +32,26 @@ Here is a look at the tRex Sec platform in action:
 
 ## 🛠 Tech Stack
 
+### Current Prototype Stack
+*Used for rapid iteration and demonstrating UI/UX without backend dependencies.*
 - **Frontend Framework:** React 18
 - **Build Tool:** Vite
 - **Routing:** React Router v6
 - **Styling:** Custom CSS (Dark Theme, Glassmorphism)
 - **Icons:** Lucide React
 - **Maps:** React Leaflet
-- **Data Management:** Context API & Session Storage
+- **Data Management:** Context API & Session Storage (`window.sessionStorage`)
+
+### Production-Grade Stack (Target Architecture)
+*The intended technology stack for the fully scaled, live production environment.*
+- **Frontend Framework:** Next.js 15 (TypeScript)
+- **UI Components:** Tailwind CSS, shadcn/ui
+- **Data Visualization:** Recharts, TanStack Table, React Flow (Graphs), React Simple Maps
+- **State & Data Fetching:** Zustand, TanStack Query
+- **Backend:** FastAPI (Python) with REST API & WebSockets
+- **Database:** PostgreSQL (Primary) + Redis (Cache)
+- **Security:** JWT Authentication, Role-Based Access Control (RBAC), bcrypt
+- **Deployment:** Vercel (Frontend), Docker (Backend)
 
 ## 🚀 Getting Started
 
