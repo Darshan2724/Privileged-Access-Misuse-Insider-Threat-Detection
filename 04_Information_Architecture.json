@@ -1,0 +1,514 @@
+{
+  "project": {
+    "name": "tRex Sec",
+    "version": "1.0",
+    "module": "Information Architecture"
+  },
+
+  "application": {
+    "type": "Enterprise Security Operations Platform",
+    "primary_layout": "Sidebar + Top Navigation + Main Content",
+    "responsive": true,
+    "default_theme": "Dark"
+  },
+
+  "navigation": {
+
+    "sidebar": [
+
+      {
+        "id": "dashboard",
+        "title": "Dashboard",
+        "icon": "layout-dashboard",
+        "route": "/dashboard"
+      },
+
+      {
+        "id": "live_monitoring",
+        "title": "Live Monitoring",
+        "icon": "activity",
+        "route": "/live-monitoring"
+      },
+
+      {
+        "id": "alerts",
+        "title": "Alerts",
+        "icon": "bell",
+        "route": "/alerts"
+      },
+
+      {
+        "id": "incidents",
+        "title": "Incidents",
+        "icon": "shield-alert",
+        "route": "/incidents"
+      },
+
+      {
+        "id": "behavior",
+        "title": "Behavior Analytics",
+        "icon": "brain",
+
+        "children": [
+
+          {
+            "title": "User Analytics",
+            "route": "/behavior/users"
+          },
+
+          {
+            "title": "Department Analytics",
+            "route": "/behavior/departments"
+          },
+
+          {
+            "title": "Behavior Timeline",
+            "route": "/behavior/timeline"
+          }
+
+        ]
+
+      },
+
+      {
+        "id": "risk",
+
+        "title": "Risk Engine",
+
+        "icon": "triangle-alert",
+
+        "children": [
+
+          {
+
+            "title": "Risk Dashboard",
+
+            "route": "/risk"
+
+          },
+
+          {
+
+            "title": "Risk Scoring",
+
+            "route": "/risk/scoring"
+
+          },
+
+          {
+
+            "title": "Adaptive Policies",
+
+            "route": "/risk/policies"
+
+          }
+
+        ]
+
+      },
+
+      {
+
+        "id": "privileged",
+
+        "title": "Privileged Access",
+
+        "icon": "key-round",
+
+        "children": [
+
+          {
+
+            "title": "Privileged Accounts",
+
+            "route": "/pam/accounts"
+
+          },
+
+          {
+
+            "title": "Approval Requests",
+
+            "route": "/pam/requests"
+
+          },
+
+          {
+
+            "title": "Session Monitoring",
+
+            "route": "/pam/sessions"
+
+          }
+
+        ]
+
+      },
+
+      {
+
+        "id": "devices",
+
+        "title": "Devices",
+
+        "icon": "laptop",
+
+        "children": [
+
+          {
+
+            "title": "Device Trust",
+
+            "route": "/devices/trust"
+
+          },
+
+          {
+
+            "title": "Endpoint Status",
+
+            "route": "/devices/endpoints"
+
+          },
+
+          {
+
+            "title": "Hardware Health",
+
+            "route": "/devices/hardware"
+
+          }
+
+        ]
+
+      },
+
+      {
+
+        "id": "forensics",
+
+        "title": "Forensics",
+
+        "icon": "search",
+
+        "route": "/forensics"
+
+      },
+
+      {
+
+        "id": "intelligence",
+
+        "title": "Threat Intelligence",
+
+        "icon": "radar",
+
+        "route": "/threat-intelligence"
+
+      },
+
+      {
+
+        "id": "reports",
+
+        "title": "Reports",
+
+        "icon": "file-text",
+
+        "route": "/reports"
+
+      },
+
+      {
+
+        "id": "compliance",
+
+        "title": "Compliance",
+
+        "icon": "badge-check",
+
+        "route": "/compliance"
+
+      },
+
+
+      {
+
+        "id": "settings",
+
+        "title": "Settings",
+
+        "icon": "settings",
+
+        "route": "/settings"
+
+      }
+
+    ]
+  },
+
+  "top_navigation": {
+
+    "left": [
+
+      "Global Search"
+
+    ],
+
+    "center": [
+
+      "Current Organization"
+
+    ],
+
+    "right": [
+
+      "Notifications",
+
+      "Active Threat Counter",
+
+      "Theme",
+
+      "User Profile"
+
+    ]
+
+  },
+
+  "global_search": {
+
+    "search_everything": true,
+
+    "search_modules": [
+
+      "Users",
+
+      "Alerts",
+
+      "Incidents",
+
+      "Devices",
+
+      "Threats",
+
+      "Reports",
+
+      "Policies",
+
+      "Sessions",
+
+      "Logs"
+
+    ],
+
+    "instant_results": true
+
+  },
+
+  "dashboard_flow": {
+
+    "default_homepage": "/dashboard",
+
+    "widget_navigation": true,
+
+    "clicking_widget_opens_detail_page": true,
+
+    "breadcrumbs": true
+
+  },
+
+  "page_hierarchy": {
+
+    "Dashboard": {
+
+      "opens": [
+
+        "Alerts",
+
+        "Risk",
+
+        "Incidents",
+
+        "Sessions",
+
+        "Users"
+
+      ]
+
+    },
+
+    "Alerts": {
+
+      "opens": [
+
+        "Incident",
+
+        "User",
+
+        "Device",
+
+        "Timeline"
+
+      ]
+
+    },
+
+    "Incidents": {
+
+      "opens": [
+
+        "Evidence",
+
+        "Timeline",
+
+        "Session",
+
+        "AI Explanation"
+
+      ]
+
+    },
+
+    "User": {
+
+      "opens": [
+
+        "Sessions",
+
+        "Risk",
+
+        "Behavior",
+
+        "Devices"
+
+      ]
+
+    },
+
+    "Device": {
+
+      "opens": [
+
+        "Hardware",
+
+        "Sessions",
+
+        "Trust",
+
+        "Events"
+
+      ]
+
+    }
+
+  },
+
+  "quick_actions": [
+
+    "Investigate Alert",
+
+    "Create Incident",
+
+    "Block User",
+
+    "Disable Device",
+
+    "Terminate Session",
+
+    "Force Password Reset",
+
+    "Generate Report",
+
+    "Request Privilege",
+
+    "Start Investigation",
+
+    "Ask AI"
+
+  ],
+
+  "global_filters": [
+
+    "Date",
+
+    "Branch",
+
+    "Department",
+
+    "Risk Level",
+
+    "Severity",
+
+    "Device",
+
+    "Operating System",
+
+    "User Role",
+
+    "Location"
+
+  ],
+
+  "notification_center": {
+
+    "categories": [
+
+      "Critical",
+
+      "High",
+
+      "Medium",
+
+      "Low",
+
+      "Information"
+
+    ],
+
+    "supports": [
+
+      "Read",
+
+      "Archive",
+
+      "Assign",
+
+      "Investigate"
+
+    ]
+
+  },
+
+  "user_profile_menu": [
+    "Profile",
+    "Preferences",
+    "Security",
+    "Activity"
+  ],
+
+  "routing_rules": {
+
+    "authentication_required": true,
+
+    "permission_check_every_route": true,
+
+    "unauthorized_redirect": "/403",
+
+    "not_found": "/404"
+
+  },
+
+  "future_navigation": [
+
+    "AI Generated Dashboard",
+
+    "Custom Dashboards",
+
+    "Widget Marketplace",
+
+    "Executive Mode",
+
+    "Mobile Companion"
+
+  ]
+}

@@ -1,0 +1,568 @@
+{
+  "project": {
+    "name": "tRex Sec",
+    "version": "1.0",
+    "design_language": "Enterprise Cyber Security Platform",
+    "inspiration": [
+      "Microsoft Defender XDR",
+      "CrowdStrike Falcon",
+      "SentinelOne",
+      "Varonis",
+      "Palo Alto Cortex XDR",
+      "IBM QRadar",
+      "Elastic Security"
+    ]
+  },
+
+  "branding": {
+    "logo": {
+      "style": "Minimal geometric T-Rex shield",
+      "icon_position": "Left",
+      "text": "tRex Sec",
+      "font_weight": "700",
+      "icon_color": "#FF5A3C"
+    },
+    "tagline": "Predict. Detect. Respond."
+  },
+
+  "theme": {
+    "mode": "Dark",
+    "future_support": [
+      "Dark",
+      "Light"
+    ],
+    "default": "Dark"
+  },
+
+  "colors": {
+    "background": "#0B0B0C",
+    "surface": "#141414",
+    "surface_secondary": "#191919",
+    "surface_hover": "#232323",
+    "sidebar": "#101010",
+    "topbar": "#111111",
+    "card": "#171717",
+    "card_hover": "#202020",
+    "border": "#282828",
+
+    "primary": "#FF5A3C",
+    "primary_hover": "#FF6E53",
+
+    "secondary": "#4ECDC4",
+
+    "success": "#22C55E",
+
+    "warning": "#F59E0B",
+
+    "critical": "#EF4444",
+
+    "high": "#FF6B35",
+
+    "medium": "#FACC15",
+
+    "low": "#4ADE80",
+
+    "info": "#3B82F6",
+
+    "purple": "#8B5CF6",
+
+    "text_primary": "#FFFFFF",
+
+    "text_secondary": "#B3B3B3",
+
+    "text_muted": "#7A7A7A",
+
+    "disabled": "#525252"
+  },
+
+  "typography": {
+
+    "font_family": "Inter",
+
+    "fallback": [
+      "Segoe UI",
+      "Roboto",
+      "Arial"
+    ],
+
+    "weights": {
+
+      "light": 300,
+
+      "regular": 400,
+
+      "medium": 500,
+
+      "semibold": 600,
+
+      "bold": 700
+
+    },
+
+    "sizes": {
+
+      "display": 40,
+
+      "h1": 34,
+
+      "h2": 28,
+
+      "h3": 24,
+
+      "h4": 20,
+
+      "body_large": 18,
+
+      "body": 16,
+
+      "small": 14,
+
+      "caption": 12
+
+    }
+
+  },
+
+  "layout": {
+
+    "sidebar_width": 270,
+
+    "collapsed_sidebar": 90,
+
+    "topbar_height": 72,
+
+    "content_padding": 30,
+
+    "card_gap": 20,
+
+    "grid": 12,
+
+    "responsive": true
+
+  },
+
+  "border_radius": {
+
+    "button": 12,
+
+    "card": 18,
+
+    "input": 12,
+
+    "modal": 22,
+
+    "badge": 999,
+
+    "avatar": 999
+
+  },
+
+  "shadow": {
+
+    "card": "0 0 24px rgba(0,0,0,0.25)",
+
+    "popup": "0 8px 40px rgba(0,0,0,0.45)",
+
+    "dropdown": "0 12px 40px rgba(0,0,0,0.4)"
+
+  },
+
+  "glassmorphism": {
+
+    "enabled": false,
+
+    "reason": "Enterprise dashboard should prioritize readability over decorative transparency."
+
+  },
+
+  "buttons": {
+
+    "primary": {
+
+      "background": "#FF5A3C",
+
+      "text": "#FFFFFF",
+
+      "hover": "#FF6E53"
+
+    },
+
+    "secondary": {
+
+      "background": "#222222",
+
+      "text": "#FFFFFF"
+
+    },
+
+    "danger": {
+
+      "background": "#EF4444"
+
+    },
+
+    "success": {
+
+      "background": "#22C55E"
+
+    },
+
+    "ghost": {
+
+      "background": "transparent",
+
+      "border": "#303030"
+
+    }
+
+  },
+
+  "inputs": {
+
+    "height": 48,
+
+    "background": "#191919",
+
+    "border": "#303030",
+
+    "focus_border": "#FF5A3C",
+
+    "placeholder": "#727272",
+
+    "text": "#FFFFFF"
+
+  },
+
+  "tables": {
+
+    "row_height": 60,
+
+    "striped": false,
+
+    "hover": true,
+
+    "sticky_header": true,
+
+    "border": "#262626"
+
+  },
+
+  "cards": {
+
+    "padding": 24,
+
+    "border": true,
+
+    "shadow": true,
+
+    "hover_effect": true,
+
+    "rounded": true
+
+  },
+
+  "charts": {
+
+    "style": "Minimal",
+
+    "grid": "#2A2A2A",
+
+    "axis": "#777777",
+
+    "label": "#FFFFFF",
+
+    "animation": true,
+
+    "colors": {
+
+      "critical": "#EF4444",
+
+      "high": "#FF6B35",
+
+      "medium": "#FACC15",
+
+      "low": "#4ADE80",
+
+      "info": "#3B82F6"
+
+    }
+
+  },
+
+  "icons": {
+
+    "library": "Lucide",
+
+    "style": "Outlined",
+
+    "size": 20,
+
+    "active_color": "#FF5A3C",
+
+    "inactive_color": "#8A8A8A"
+
+  },
+
+  "animations": {
+
+    "duration": "200ms",
+
+    "curve": "ease",
+
+    "page_transition": "Fade",
+
+    "card_hover": "Scale 1.02",
+
+    "button_hover": "Brightness Increase",
+
+    "loading": "Skeleton"
+
+  },
+
+  "notifications": {
+
+    "position": "Top Right",
+
+    "stack_limit": 5,
+
+    "auto_close": 5000
+
+  },
+
+  "dashboard_style": {
+
+    "layout": "Widget Based",
+
+    "widget_spacing": 20,
+
+    "widget_height": "Auto",
+
+    "drag_drop": true,
+
+    "resize": true,
+
+    "favorite_widgets": true
+
+  },
+
+  "severity_colors": {
+
+    "critical": "#EF4444",
+
+    "high": "#FF7A00",
+
+    "medium": "#FFD400",
+
+    "low": "#22C55E",
+
+    "informational": "#3B82F6"
+
+  },
+
+  "risk_score": {
+
+    "0_20": "#22C55E",
+
+    "21_40": "#A3E635",
+
+    "41_60": "#FACC15",
+
+    "61_80": "#F97316",
+
+    "81_100": "#EF4444"
+
+  },
+
+  "maps": {
+
+    "style": "Dark",
+
+    "country_border": "#444444",
+
+    "background": "#0F172A",
+
+    "marker_animation": true
+
+  },
+
+  "timeline": {
+
+    "orientation": "Vertical",
+
+    "connector": "#3A3A3A",
+
+    "node_size": 12
+
+  },
+
+  "modals": {
+
+    "blur_background": true,
+
+    "close_on_escape": true,
+
+    "close_on_outside_click": false
+
+  },
+
+  "empty_states": {
+
+    "illustration": true,
+
+    "show_action_button": true,
+
+    "friendly_message": true
+
+  },
+
+  "loading": {
+
+    "type": "Skeleton",
+
+    "progress_bar": true,
+
+    "minimum_display": 400
+
+  },
+
+  "data_visualization": {
+
+    "preferred": [
+
+      "Area Chart",
+
+      "Line Chart",
+
+      "Heatmap",
+
+      "Risk Matrix",
+
+      "Threat Timeline",
+
+      "Donut Chart",
+
+      "Tree Map",
+
+      "World Map",
+
+      "Node Graph",
+
+      "Activity Stream"
+
+    ],
+
+    "avoid": [
+
+      "3D Charts",
+
+      "Pie Explosion",
+
+      "Rainbow Charts",
+
+      "Flashy Animations"
+    ]
+  },
+
+  "design_principles": [
+
+    "Minimal",
+
+    "Professional",
+
+    "Enterprise",
+
+    "Cyber Security",
+
+    "Dashboard First",
+
+    "Data Focused",
+
+    "No Visual Clutter",
+
+    "Large White Space",
+
+    "High Contrast",
+
+    "Accessible",
+
+    "Fast",
+
+    "Responsive",
+
+    "Explainable AI",
+
+    "Information Density Without Overload"
+  ],
+
+  "accessibility": {
+
+    "wcag": "2.2 AA",
+
+    "keyboard_navigation": true,
+
+    "screen_reader": true,
+
+    "high_contrast_mode": true,
+
+    "focus_indicator": true
+  },
+
+  "responsive_breakpoints": {
+
+    "mobile": 480,
+
+    "tablet": 768,
+
+    "laptop": 1024,
+
+    "desktop": 1440,
+
+    "ultrawide": 1920
+  },
+
+  "future_ui": {
+
+    "3d_security_graph": true,
+
+    "interactive_attack_map": true,
+
+    "voice_ai_assistant": true,
+
+    "ai_generated_dashboard": true,
+
+    "natural_language_search": true,
+
+    "custom_widget_builder": true,
+
+    "executive_mode": true
+  },
+
+  "strict_design_rules": [
+
+    "Never use bright backgrounds.",
+
+    "Never use neon colors except for alerts.",
+
+    "Never use more than five severity colors.",
+
+    "Every page must have consistent spacing.",
+
+    "Every card must have the same border radius.",
+
+    "Every table must use sticky headers.",
+
+    "Every page must support dark mode.",
+
+    "Every chart must use the same color system.",
+
+    "Every icon must come from the same icon library.",
+
+    "Every component must be reusable.",
+
+    "Never use gradients except for logo accents.",
+
+    "Animations must be subtle and purposeful.",
+
+    "Security information must always have the highest visual priority."
+  ]
+}

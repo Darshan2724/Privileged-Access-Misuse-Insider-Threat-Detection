@@ -1,0 +1,481 @@
+{
+  "project": {
+    "name": "tRex Sec",
+    "screen": "Incident Center",
+    "version": "1.0",
+    "goal": "Build an enterprise-grade Incident Center where SOC analysts can investigate, manage, track, assign, escalate, and resolve security incidents. This page serves as the central workspace for incident response and investigation."
+  },
+
+  "important_rules": {
+    "follow_design_system": true,
+    "follow_information_architecture": true,
+    "dark_theme_only": true,
+    "enterprise_design": true,
+    "prototype_with_mock_data": true,
+    "future_ai_ready": true,
+    "do_not_copy_existing_products": true,
+    "unique_layout": true
+  },
+
+  "layout": {
+    "type": "Sidebar + Topbar + Multi Panel Workspace",
+    "responsive": true,
+    "desktop_first": true
+  },
+
+  "page": {
+    "title": "Incident Center",
+    "subtitle": "Centralized investigation and response workspace for security incidents."
+  },
+
+  "summary_cards": [
+    {
+      "title": "Open Incidents",
+      "color": "critical"
+    },
+    {
+      "title": "Investigating",
+      "color": "warning"
+    },
+    {
+      "title": "Resolved",
+      "color": "success"
+    },
+    {
+      "title": "Escalated",
+      "color": "info"
+    },
+    {
+      "title": "Average Resolution Time",
+      "type": "metric"
+    },
+    {
+      "title": "Assigned To Me",
+      "type": "counter"
+    }
+  ],
+
+  "toolbar": {
+
+    "global_search": true,
+
+    "filters": [
+
+      "Incident ID",
+
+      "Severity",
+
+      "Priority",
+
+      "Status",
+
+      "Branch",
+
+      "Department",
+
+      "Assigned Analyst",
+
+      "Created Date",
+
+      "Incident Type"
+
+    ],
+
+    "actions": [
+
+      "Create Incident",
+
+      "Export",
+
+      "Refresh",
+
+      "Bulk Assign",
+
+      "Bulk Close",
+
+      "Bulk Escalate"
+
+    ]
+
+  },
+
+  "main_table": {
+
+    "title": "Incident Queue",
+
+    "columns": [
+
+      "Priority",
+
+      "Incident ID",
+
+      "Title",
+
+      "Branch",
+
+      "Owner",
+
+      "Severity",
+
+      "Created",
+
+      "Status"
+
+    ],
+
+    "pagination": true,
+
+    "sorting": true,
+
+    "search": true,
+
+    "multi_select": true,
+
+    "click_row": "Open Investigation Workspace"
+
+  },
+
+  "investigation_workspace": {
+
+    "type": "Slide Over Drawer",
+
+    "position": "Right",
+
+    "width": "45%",
+
+    "purpose": "Allow complete investigation without leaving Incident Center.",
+
+    "header": [
+
+      "Incident ID",
+
+      "Severity",
+
+      "Priority",
+
+      "Status",
+
+      "Assigned Analyst"
+
+    ],
+
+    "sections": [
+
+      {
+
+        "title": "Incident Summary",
+
+        "fields": [
+
+          "Incident Name",
+
+          "Description",
+
+          "Detection Time",
+
+          "Current Status",
+
+          "Category"
+
+        ]
+
+      },
+
+      {
+
+        "title": "Affected User",
+
+        "fields": [
+
+          "Employee",
+
+          "Department",
+
+          "Risk Score",
+
+          "Current Session"
+
+        ],
+
+        "action": "Open User Profile"
+
+      },
+
+      {
+
+        "title": "Affected Device",
+
+        "fields": [
+
+          "Hostname",
+
+          "Operating System",
+
+          "IP Address",
+
+          "Trust Score"
+
+        ],
+
+        "action": "Open Device Profile"
+
+      },
+
+      {
+
+        "title": "Evidence",
+
+        "items": [
+
+          "Logs",
+
+          "Screenshots (Future)",
+
+          "Commands",
+
+          "Network Connections",
+
+          "Downloaded Files",
+
+          "USB Events",
+
+          "Session History"
+
+        ]
+
+      },
+
+      {
+
+        "title": "Incident Timeline",
+
+        "type": "Vertical Timeline"
+
+      },
+
+      {
+
+        "title": "Related Alerts"
+
+      },
+
+      {
+
+        "title": "Related Sessions"
+
+      },
+
+      {
+
+        "title": "Related Devices"
+
+      },
+
+      {
+
+        "title": "Related Users"
+
+      },
+
+      {
+
+        "title": "Analyst Notes"
+
+      }
+
+    ]
+
+  },
+
+  "relationship_graph": {
+
+    "enabled": true,
+
+    "title": "Incident Relationship Graph",
+
+    "nodes": [
+
+      "Incident",
+
+      "User",
+
+      "Device",
+
+      "Branch",
+
+      "Session",
+
+      "Alert",
+
+      "Policy",
+
+      "Administrator"
+
+    ],
+
+    "click_node": "Open Related Object"
+
+  },
+
+  "quick_actions": [
+
+    "Assign Analyst",
+
+    "Escalate",
+
+    "Resolve",
+
+    "Reopen",
+
+    "Create Case",
+
+    "Block User",
+
+    "Disable Device",
+
+    "Terminate Session",
+
+    "Generate Report",
+
+    "Export Evidence"
+
+  ],
+
+  "incident_status": [
+
+    "Open",
+
+    "Assigned",
+
+    "Investigating",
+
+    "Contained",
+
+    "Resolved",
+
+    "Closed"
+
+  ],
+
+  "priority": [
+
+    "Critical",
+
+    "High",
+
+    "Medium",
+
+    "Low"
+
+  ],
+
+  "incident_categories": [
+
+    "Credential Compromise",
+
+    "Insider Threat",
+
+    "Privilege Misuse",
+
+    "Malware",
+
+    "Unauthorized Access",
+
+    "Sensitive Data Access",
+
+    "USB Activity",
+
+    "Policy Violation",
+
+    "Endpoint Compromise",
+
+    "Suspicious Login"
+
+  ],
+
+  "charts": [
+
+    "Incidents by Severity",
+
+    "Incidents by Branch",
+
+    "Incident Trend",
+
+    "Resolution Time",
+
+    "Incident Categories"
+
+  ],
+
+  "interactions": {
+
+    "click_user": "Open User Profile",
+
+    "click_device": "Open Device Profile",
+
+    "click_branch": "Open Branch Dashboard",
+
+    "click_alert": "Open Alert",
+
+    "click_session": "Open Session Monitoring",
+
+    "click_policy": "Open Policy"
+
+  },
+
+  "prototype": {
+
+    "mock_data": true,
+
+    "simulate_incidents": true,
+
+    "simulate_status_updates": true,
+
+    "simulate_new_incidents": true,
+
+    "auto_refresh": true
+
+  },
+
+  "future_features": [
+
+    "AI Root Cause Analysis",
+
+    "AI Timeline Summary",
+
+    "AI Suggested Containment",
+
+    "Automatic Incident Correlation",
+
+    "Threat Intelligence Correlation",
+
+    "Playbook Automation",
+
+    "SOAR Integration"
+
+  ],
+
+  "design_guidelines": [
+
+    "Follow project Design System.",
+
+    "Investigation workspace opens in a right-side drawer.",
+
+    "Never navigate away from the incident list during investigation.",
+
+    "Relationship graph must be interactive.",
+
+    "Timeline should always remain visible.",
+
+    "Every related object should be clickable.",
+
+    "Support loading, empty, and error states.",
+
+    "Use smooth animations under 200ms.",
+
+    "Use Lucide icons.",
+
+    "Maintain enterprise-level appearance."
+
+  ]
+}

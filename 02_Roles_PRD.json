@@ -1,0 +1,837 @@
+{
+  "module": "Role Based Access Control",
+
+  "version": "1.0",
+
+  "authentication": {
+
+    "supported_methods": [
+
+      "Username Password",
+
+      "MFA",
+
+      "Passkey",
+
+      "Hardware Security Key",
+
+      "Biometric",
+
+      "Risk Based Authentication",
+
+      "SSO",
+
+      "LDAP",
+
+      "Active Directory",
+
+      "OAuth2",
+
+      "OpenID Connect"
+
+    ],
+
+    "session_management": {
+
+      "single_login": true,
+
+      "multiple_sessions": true,
+
+      "idle_timeout_minutes": 15,
+
+      "maximum_session_hours": 8,
+
+      "force_logout_on_high_risk": true,
+
+      "refresh_token_rotation": true
+
+    }
+
+  },
+
+  "authorization": {
+
+    "model": [
+
+      "RBAC",
+
+      "ABAC"
+
+    ],
+
+    "policy_engine": true,
+
+    "dynamic_permissions": true,
+
+    "least_privilege": true,
+
+    "approval_required_for_privileged_actions": true
+
+  },
+
+  "roles": [
+
+    {
+
+      "id": 1,
+
+      "name": "Super Admin",
+
+      "description": "Complete system ownership.",
+
+      "dashboard": "Global",
+
+      "permissions": {
+
+        "users": [
+
+          "create",
+
+          "edit",
+
+          "delete",
+
+          "view",
+
+          "disable"
+
+        ],
+
+        "roles": [
+
+          "create",
+
+          "assign",
+
+          "delete",
+
+          "edit"
+
+        ],
+
+        "policies": [
+
+          "full"
+
+        ],
+
+        "alerts": [
+
+          "full"
+
+        ],
+
+        "incidents": [
+
+          "full"
+
+        ],
+
+        "devices": [
+
+          "full"
+
+        ],
+
+        "integrations": [
+
+          "full"
+
+        ],
+
+        "ai": [
+
+          "full"
+
+        ],
+
+        "audit_logs": [
+
+          "view",
+
+          "export",
+
+          "delete"
+
+        ]
+
+      }
+
+    },
+
+    {
+
+      "id": 2,
+
+      "name": "Security Administrator",
+
+      "description": "Manages security configuration.",
+
+      "dashboard": "Security",
+
+      "permissions": {
+
+        "users": [
+
+          "view",
+
+          "disable"
+
+        ],
+
+        "alerts": [
+
+          "view",
+
+          "close"
+
+        ],
+
+        "policies": [
+
+          "create",
+
+          "edit",
+
+          "delete"
+
+        ],
+
+        "devices": [
+
+          "view",
+
+          "block"
+
+        ],
+
+        "integrations": [
+
+          "manage"
+
+        ],
+
+        "audit_logs": [
+
+          "view"
+
+        ]
+
+      }
+
+    },
+
+    {
+
+      "id": 3,
+
+      "name": "SOC Analyst",
+
+      "description": "Investigates alerts.",
+
+      "dashboard": "SOC",
+
+      "permissions": {
+
+        "alerts": [
+
+          "view",
+
+          "assign",
+
+          "investigate",
+
+          "close"
+
+        ],
+
+        "incidents": [
+
+          "create",
+
+          "edit",
+
+          "resolve"
+
+        ],
+
+        "users": [
+
+          "view"
+
+        ],
+
+        "devices": [
+
+          "view"
+
+        ],
+
+        "audit_logs": [
+
+          "view"
+
+        ]
+
+      }
+
+    },
+
+    {
+
+      "id": 4,
+
+      "name": "SOC Manager",
+
+      "description": "Manages SOC operations.",
+
+      "dashboard": "SOC Manager",
+
+      "permissions": {
+
+        "alerts": [
+
+          "full"
+
+        ],
+
+        "incidents": [
+
+          "full"
+
+        ],
+
+        "reports": [
+
+          "full"
+
+        ],
+
+        "team": [
+
+          "assign",
+
+          "monitor"
+
+        ],
+
+        "analytics": [
+
+          "view"
+
+        ]
+
+      }
+
+    },
+
+    {
+
+      "id": 5,
+
+      "name": "Compliance Officer",
+
+      "description": "Audits compliance.",
+
+      "dashboard": "Compliance",
+
+      "permissions": {
+
+        "audit_logs": [
+
+          "view",
+
+          "export"
+
+        ],
+
+        "reports": [
+
+          "view",
+
+          "generate"
+
+        ],
+
+        "incidents": [
+
+          "view"
+
+        ],
+
+        "policies": [
+
+          "view"
+
+        ]
+
+      }
+
+    },
+
+    {
+
+      "id": 6,
+
+      "name": "Risk Officer",
+
+      "description": "Monitors organizational risk.",
+
+      "dashboard": "Risk",
+
+      "permissions": {
+
+        "risk_dashboard": [
+
+          "view"
+
+        ],
+
+        "reports": [
+
+          "view"
+
+        ],
+
+        "analytics": [
+
+          "view"
+
+        ],
+
+        "users": [
+
+          "view"
+
+        ]
+
+      }
+
+    },
+
+    {
+
+      "id": 7,
+
+      "name": "Identity Administrator",
+
+      "description": "Manages identities.",
+
+      "dashboard": "Identity",
+
+      "permissions": {
+
+        "users": [
+
+          "create",
+
+          "edit",
+
+          "disable"
+
+        ],
+
+        "groups": [
+
+          "manage"
+
+        ],
+
+        "roles": [
+
+          "assign"
+
+        ],
+
+        "authentication": [
+
+          "manage"
+
+        ]
+
+      }
+
+    },
+
+    {
+
+      "id": 8,
+
+      "name": "Privileged User",
+
+      "description": "Bank administrator.",
+
+      "dashboard": "Privileged",
+
+      "permissions": {
+
+        "approved_systems": [
+
+          "access"
+
+        ],
+
+        "request_elevation": true,
+
+        "session_recorded": true,
+
+        "continuous_monitoring": true,
+
+        "high_risk_actions_require_approval": true
+
+      }
+
+    },
+
+    {
+
+      "id": 9,
+
+      "name": "Employee",
+
+      "description": "Regular bank employee.",
+
+      "dashboard": "Employee",
+
+      "permissions": {
+
+        "profile": [
+
+          "view",
+
+          "edit"
+
+        ],
+
+        "alerts": [
+
+          "self"
+
+        ],
+
+        "devices": [
+
+          "self"
+
+        ]
+
+      }
+
+    },
+
+    {
+
+      "id": 10,
+
+      "name": "Executive",
+
+      "description": "Management dashboard.",
+
+      "dashboard": "Executive",
+
+      "permissions": {
+
+        "analytics": [
+
+          "view"
+
+        ],
+
+        "risk_dashboard": [
+
+          "view"
+
+        ],
+
+        "reports": [
+
+          "view"
+
+        ],
+
+        "executive_summary": [
+
+          "view"
+
+        ]
+
+      }
+
+    }
+
+  ],
+
+  "permission_groups": [
+
+    "User Management",
+
+    "Role Management",
+
+    "Alert Management",
+
+    "Incident Response",
+
+    "Threat Intelligence",
+
+    "AI Engine",
+
+    "Risk Engine",
+
+    "Behavior Analytics",
+
+    "Policy Management",
+
+    "Session Monitoring",
+
+    "Privileged Access",
+
+    "Audit Logs",
+
+    "Compliance",
+
+    "Reports",
+
+    "Settings",
+
+    "Integrations",
+
+    "Device Management",
+
+    "Authentication",
+
+    "API Management"
+
+  ],
+
+  "resource_protection": {
+
+    "users": "RBAC",
+
+    "alerts": "RBAC",
+
+    "incidents": "RBAC",
+
+    "devices": "RBAC",
+
+    "policies": "RBAC",
+
+    "audit_logs": "ABAC",
+
+    "reports": "ABAC",
+
+    "executive_dashboard": "ABAC",
+
+    "security_dashboard": "RBAC",
+
+    "ai_models": "Admin Only"
+
+  },
+
+  "attribute_based_rules": [
+
+    {
+
+      "rule": "Office Location",
+
+      "action": "Restrict access outside assigned branch"
+
+    },
+
+    {
+
+      "rule": "Working Hours",
+
+      "action": "Increase risk score"
+
+    },
+
+    {
+
+      "rule": "Unknown Device",
+
+      "action": "Require MFA"
+
+    },
+
+    {
+
+      "rule": "Country Changed",
+
+      "action": "Block login"
+
+    },
+
+    {
+
+      "rule": "Impossible Travel",
+
+      "action": "Block session"
+
+    },
+
+    {
+
+      "rule": "VPN Detected",
+
+      "action": "Increase monitoring"
+
+    },
+
+    {
+
+      "rule": "High Risk User",
+
+      "action": "Continuous authentication"
+
+    },
+
+    {
+
+      "rule": "Admin Action",
+
+      "action": "Record full session"
+
+    }
+
+  ],
+
+  "approval_workflows": {
+
+    "requires_approval": [
+
+      "Database Export",
+
+      "Bulk Customer Download",
+
+      "Privilege Elevation",
+
+      "Role Assignment",
+
+      "Firewall Changes",
+
+      "Security Policy Changes",
+
+      "Server Shutdown",
+
+      "Production Deployment",
+
+      "Certificate Rotation",
+
+      "Access to Critical Systems"
+
+    ],
+
+    "approval_levels": [
+
+      "Manager",
+
+      "Security Administrator",
+
+      "SOC Manager",
+
+      "Executive"
+
+    ]
+
+  },
+
+  "break_glass_account": {
+
+    "enabled": true,
+
+    "offline_credentials": true,
+
+    "dual_approval": true,
+
+    "mandatory_session_recording": true,
+
+    "automatic_post_incident_review": true
+
+  },
+
+  "risk_based_permissions": {
+
+    "low_risk": {
+
+      "authentication": "Password + MFA",
+
+      "access": "Normal"
+
+    },
+
+    "medium_risk": {
+
+      "authentication": "Biometric + MFA",
+
+      "access": "Restricted"
+
+    },
+
+    "high_risk": {
+
+      "authentication": "Hardware Key",
+
+      "access": "Read Only"
+
+    },
+
+    "critical_risk": {
+
+      "authentication": "Blocked",
+
+      "access": "Disabled",
+
+      "notify_soc": true,
+
+      "create_incident": true
+
+    }
+
+  },
+
+  "audit_requirements": {
+
+    "log_every_action": true,
+
+    "log_login": true,
+
+    "log_logout": true,
+
+    "log_failed_login": true,
+
+    "log_role_change": true,
+
+    "log_policy_change": true,
+
+    "log_ai_decision": true,
+
+    "log_file_download": true,
+
+    "log_database_export": true,
+
+    "immutable_logs": true
+
+  },
+
+  "future_roles": [
+
+    "AI Security Copilot",
+
+    "External Auditor",
+
+    "Vendor",
+
+    "Third Party Contractor",
+
+    "Branch Administrator",
+
+    "Fraud Investigator",
+
+    "Forensic Investigator",
+
+    "Threat Hunter",
+
+    "Digital Banking Administrator"
+
+  ]
+}

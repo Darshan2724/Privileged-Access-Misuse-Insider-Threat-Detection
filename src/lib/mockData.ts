@@ -52,7 +52,7 @@ export type IncidentRecord = {
   owner: string;
   severity: 'Critical' | 'High' | 'Medium' | 'Low';
   created: string;
-  status: 'Open' | 'Assigned' | 'Investigating' | 'Contained' | 'Resolved' | 'Closed';
+  status: 'Open' | 'Assigned' | 'Investigating' | 'Contained' | 'Resolved' | 'Closed' | 'Escalated';
   category: string;
   user: string;
   device: string;

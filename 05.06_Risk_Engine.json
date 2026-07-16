@@ -1,0 +1,334 @@
+{
+  "project": {
+    "name": "tRex Sec",
+    "screen": "Risk Engine",
+    "version": "1.0",
+    "goal": "Build a centralized Risk Engine that continuously calculates and visualizes risk scores for users, privileged accounts, endpoints, branches, and sessions. The page should aggregate multiple security signals into an understandable risk posture for SOC analysts."
+  },
+
+  "important_rules": {
+    "follow_design_system": true,
+    "follow_information_architecture": true,
+    "dark_theme_only": true,
+    "enterprise_design": true,
+    "prototype_with_mock_data": true,
+    "future_ai_ready": true,
+    "unique_layout": true,
+    "focus_on_risk_visualization": true
+  },
+
+  "layout": {
+    "type": "Sidebar + Topbar + Risk Dashboard",
+    "responsive": true,
+    "desktop_first": true
+  },
+
+  "page": {
+    "title": "Risk Engine",
+    "subtitle": "Enterprise-wide dynamic risk assessment and prioritization."
+  },
+
+  "summary_cards": [
+    {
+      "title": "Overall Enterprise Risk",
+      "type": "Risk Gauge",
+      "color": "critical"
+    },
+    {
+      "title": "High Risk Users",
+      "color": "warning"
+    },
+    {
+      "title": "High Risk Devices",
+      "color": "critical"
+    },
+    {
+      "title": "High Risk Branches",
+      "color": "info"
+    },
+    {
+      "title": "Privileged Accounts at Risk",
+      "color": "primary"
+    },
+    {
+      "title": "Average Risk Score",
+      "type": "Metric"
+    }
+  ],
+
+  "toolbar": {
+    "global_search": true,
+    "filters": [
+      "Risk Level",
+      "Branch",
+      "Department",
+      "User",
+      "Device",
+      "Role",
+      "Incident Status",
+      "Date"
+    ],
+    "actions": [
+      "Refresh",
+      "Export",
+      "Compare Risks",
+      "Reset Filters"
+    ]
+  },
+
+  "widgets": [
+
+    {
+      "title": "Enterprise Risk Overview",
+      "type": "Interactive Risk Gauge",
+      "description": "Shows the overall security posture of the bank."
+    },
+
+    {
+      "title": "Risk Trend",
+      "type": "Area Chart"
+    },
+
+    {
+      "title": "Branch Risk Heatmap",
+      "type": "Heatmap"
+    },
+
+    {
+      "title": "Risk Distribution",
+      "type": "Donut Chart"
+    },
+
+    {
+      "title": "Top 20 High Risk Users",
+      "type": "Table"
+    },
+
+    {
+      "title": "Top 20 High Risk Devices",
+      "type": "Table"
+    },
+
+    {
+      "title": "Top High Risk Branches",
+      "type": "Bar Chart"
+    }
+
+  ],
+
+  "risk_scoring": {
+
+    "score_range": "0-100",
+
+    "risk_levels": {
+
+      "0-20": "Low",
+
+      "21-40": "Moderate",
+
+      "41-60": "Elevated",
+
+      "61-80": "High",
+
+      "81-100": "Critical"
+
+    },
+
+    "risk_factors": [
+
+      "Failed Logins",
+
+      "Unusual Login Time",
+
+      "Unknown Device",
+
+      "Multiple Device Usage",
+
+      "USB Usage",
+
+      "Privilege Escalation",
+
+      "Sensitive File Access",
+
+      "Database Export",
+
+      "Policy Violation",
+
+      "Multiple Password Resets",
+
+      "New Location Login",
+
+      "Concurrent Sessions",
+
+      "Inactive Account Usage",
+
+      "Suspicious Network Activity"
+
+    ]
+
+  },
+
+  "risk_dashboard": {
+
+    "table": {
+
+      "columns": [
+
+        "Entity",
+
+        "Entity Type",
+
+        "Branch",
+
+        "Risk Score",
+
+        "Risk Level",
+
+        "Primary Reason",
+
+        "Status"
+
+      ],
+
+      "clickAction": "Open Risk Details"
+
+    }
+
+  },
+
+  "risk_details_drawer": {
+
+    "enabled": true,
+
+    "position": "Right",
+
+    "type": "Slide Drawer",
+
+    "width": "45%",
+
+    "sections": [
+
+      "Risk Summary",
+
+      "Risk Timeline",
+
+      "Risk Factors",
+
+      "Related Alerts",
+
+      "Related Incidents",
+
+      "Behavior Summary",
+
+      "Sessions",
+
+      "Devices",
+
+      "Authentication History",
+
+      "Recent Activities"
+
+    ],
+
+    "quick_actions": [
+
+      "Open Incident",
+
+      "Open Behavior Analytics",
+
+      "Open Device",
+
+      "Open Branch",
+
+      "View Timeline"
+
+    ]
+
+  },
+
+  "charts": [
+
+    "Risk Gauge",
+
+    "Risk Trend",
+
+    "Risk Heatmap",
+
+    "Area Chart",
+
+    "Bar Chart",
+
+    "Donut Chart"
+
+  ],
+
+  "interactions": {
+
+    "click_user": "Open User Profile",
+
+    "click_branch": "Open Branch Dashboard",
+
+    "click_device": "Open Device Profile",
+
+    "click_incident": "Open Incident Center",
+
+    "click_alert": "Open Alert Center",
+
+    "click_behavior": "Open Behavior Analytics"
+
+  },
+
+  "prototype": {
+
+    "mock_data": true,
+
+    "simulate_risk_updates": true,
+
+    "simulate_branch_risk": true,
+
+    "simulate_device_risk": true,
+
+    "simulate_user_risk": true,
+
+    "auto_refresh": true
+
+  },
+
+  "future_features": [
+
+    "AI Dynamic Risk Calculation",
+
+    "Predictive Risk Forecasting",
+
+    "Behavior Based Risk Adjustment",
+
+    "Risk Explainability",
+
+    "Continuous Adaptive Trust",
+
+    "Cross Branch Risk Correlation",
+
+    "Risk Recommendations"
+
+  ],
+
+  "design_guidelines": [
+
+    "Follow Design System.",
+
+    "Risk Gauge should be the primary visual.",
+
+    "Risk colors must remain consistent across the application.",
+
+    "Every risk item should be clickable.",
+
+    "Support smooth animations.",
+
+    "Maintain enterprise appearance.",
+
+    "Avoid visual clutter.",
+
+    "Support loading, empty and error states."
+
+  ]
+}

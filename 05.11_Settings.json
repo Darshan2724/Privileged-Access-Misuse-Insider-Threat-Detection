@@ -1,0 +1,276 @@
+{
+  "project": {
+    "name": "tRex Sec",
+    "screen": "Settings",
+    "version": "1.0",
+    "goal": "Build a centralized System Configuration Center for administrators to manage organization settings, branches, security policies, authentication, notifications, integrations, dashboard preferences, and application configuration."
+  },
+
+  "important_rules": {
+    "follow_design_system": true,
+    "follow_information_architecture": true,
+    "dark_theme_only": true,
+    "enterprise_design": true,
+    "prototype_with_mock_data": true,
+    "future_ai_ready": true,
+    "organized_navigation": true
+  },
+
+  "layout": {
+    "type": "Sidebar + Topbar + Settings Workspace",
+    "responsive": true,
+    "desktop_first": true
+  },
+
+  "page": {
+    "title": "System Settings",
+    "subtitle": "Configure and manage the tRex Sec platform."
+  },
+
+  "navigation": {
+    "type": "Left Settings Navigation",
+    "sections": [
+      "General",
+      "Organization",
+      "Branches",
+      "Authentication",
+      "Risk Engine",
+      "Behavior Analytics",
+      "Alert Rules",
+      "Incident Workflow",
+      "Privileged Access",
+      "Device Monitoring",
+      "Notifications",
+      "Reports",
+      "Dashboard",
+      "Security",
+      "Integrations",
+      "Backup & Restore",
+      "Audit",
+      "Appearance",
+      "About"
+    ]
+  },
+
+  "general": {
+    "fields": [
+      "Organization Name",
+      "Organization Logo",
+      "Application Name",
+      "Default Timezone",
+      "Language",
+      "Currency",
+      "Date Format"
+    ]
+  },
+
+  "organization": {
+    "fields": [
+      "Head Office",
+      "Administrator",
+      "Support Contact",
+      "Emergency Contact"
+    ]
+  },
+
+  "branches": {
+    "features": [
+      "View Branches",
+      "Add Branch",
+      "Edit Branch",
+      "Disable Branch",
+      "Assign Manager",
+      "Branch Status"
+    ]
+  },
+
+  "authentication": {
+    "features": [
+      "Password Policy",
+      "Multi-Factor Authentication",
+      "Session Timeout",
+      "Maximum Login Attempts",
+      "Account Lock Duration",
+      "Trusted Devices"
+    ]
+  },
+
+  "risk_engine": {
+    "features": [
+      "Risk Threshold",
+      "Risk Score Weight",
+      "High Risk Trigger",
+      "Critical Risk Trigger"
+    ]
+  },
+
+  "behavior_analytics": {
+    "features": [
+      "Behavior Monitoring",
+      "Behavior Baseline",
+      "Login Time Window",
+      "USB Monitoring",
+      "Sensitive File Monitoring"
+    ]
+  },
+
+  "alert_rules": {
+    "features": [
+      "Alert Severity Mapping",
+      "Alert Escalation",
+      "Notification Delay",
+      "Auto Close Rules"
+    ]
+  },
+
+  "incident_workflow": {
+    "features": [
+      "Incident Status",
+      "Escalation Policy",
+      "Assignment Rules",
+      "Resolution SLA"
+    ]
+  },
+
+  "privileged_access": {
+    "features": [
+      "Approval Workflow",
+      "Maximum Session Time",
+      "Emergency Access",
+      "Temporary Privilege",
+      "Session Recording (Future)"
+    ]
+  },
+
+  "device_monitoring": {
+    "features": [
+      "Trust Threshold",
+      "Unknown Device Policy",
+      "USB Policy",
+      "Offline Device Timeout"
+    ]
+  },
+
+  "notifications": {
+    "channels": [
+      "In-App",
+      "Email",
+      "SMS",
+      "Microsoft Teams (Future)",
+      "Slack (Future)"
+    ]
+  },
+
+  "reports": {
+    "features": [
+      "Scheduled Reports",
+      "Default Export Format",
+      "Executive Reports",
+      "Retention Period"
+    ]
+  },
+
+  "dashboard": {
+    "features": [
+      "Widget Visibility",
+      "Widget Order",
+      "Refresh Rate",
+      "Default Branch",
+      "Theme"
+    ]
+  },
+
+  "security": {
+    "features": [
+      "Encryption Status",
+      "System Health",
+      "Certificate Status",
+      "Application Version",
+      "License Information"
+    ]
+  },
+
+  "integrations": {
+    "available": [
+      "Microsoft Active Directory",
+      "LDAP",
+      "Keycloak",
+      "Shibboleth",
+      "SIEM",
+      "REST API"
+    ]
+  },
+
+  "backup_restore": {
+    "features": [
+      "Backup Configuration",
+      "Restore Configuration",
+      "Export Settings",
+      "Import Settings"
+    ]
+  },
+
+  "audit": {
+    "features": [
+      "Configuration Changes",
+      "Administrator Activity",
+      "System Logs"
+    ]
+  },
+
+  "appearance": {
+    "features": [
+      "Dark Theme",
+      "Accent Color",
+      "Compact Mode",
+      "Sidebar Style"
+    ]
+  },
+
+  "about": {
+    "show": [
+      "Application Version",
+      "Build Number",
+      "License",
+      "Developer",
+      "Copyright"
+    ]
+  },
+
+  "quick_actions": [
+    "Save Settings",
+    "Discard Changes",
+    "Reset Defaults",
+    "Export Configuration",
+    "Import Configuration",
+    "Restart Services (Prototype)"
+  ],
+
+  "prototype": {
+    "mock_data": true,
+    "settings_persist_locally": true,
+    "show_success_messages": true
+  },
+
+  "future_features": [
+    "AI Configuration Assistant",
+    "Policy Recommendation Engine",
+    "Automatic Configuration Validation",
+    "Cloud Synchronization",
+    "Quantum Cryptography Settings",
+    "Multi-Tenant Management"
+  ],
+
+  "design_guidelines": [
+    "Follow Design System.",
+    "Use a left-side settings navigation similar to enterprise applications.",
+    "Group related settings into expandable sections.",
+    "Show descriptions below each setting.",
+    "Use cards instead of long forms.",
+    "Support loading, empty, and error states.",
+    "Maintain enterprise appearance.",
+    "Use Lucide icons.",
+    "Keep animations below 200ms.",
+    "Prevent accidental configuration changes with confirmation dialogs."
+  ]
+}

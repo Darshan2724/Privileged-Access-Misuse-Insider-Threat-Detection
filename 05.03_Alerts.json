@@ -1,0 +1,346 @@
+{
+  "project": {
+    "name": "tRex Sec",
+    "screen": "Alert Center",
+    "version": "1.0",
+    "goal": "Build an enterprise-grade Alert Center where SOC analysts can view, investigate, filter, prioritize, assign, acknowledge, and manage security alerts. This should be the central queue for security detections."
+  },
+
+  "important_rules": {
+    "follow_design_system": true,
+    "dark_theme_only": true,
+    "enterprise_layout": true,
+    "prototype_with_mock_data": true,
+    "future_ai_ready": true,
+    "focus_on_usability": true
+  },
+
+  "layout": {
+    "type": "Sidebar + Topbar + Alert Workspace",
+    "responsive": true,
+    "desktop_first": true
+  },
+
+  "page": {
+    "title": "Alert Center",
+    "subtitle": "Monitor and investigate security alerts across the organization."
+  },
+
+  "summary_cards": [
+    {
+      "title": "Critical Alerts",
+      "color": "critical"
+    },
+    {
+      "title": "High Alerts",
+      "color": "warning"
+    },
+    {
+      "title": "Medium Alerts",
+      "color": "info"
+    },
+    {
+      "title": "Low Alerts",
+      "color": "success"
+    },
+    {
+      "title": "Acknowledged",
+      "color": "primary"
+    },
+    {
+      "title": "Assigned",
+      "color": "secondary"
+    }
+  ],
+
+  "toolbar": {
+
+    "search": true,
+
+    "filters": [
+
+      "Severity",
+
+      "Status",
+
+      "Branch",
+
+      "Department",
+
+      "User",
+
+      "Device",
+
+      "Alert Type",
+
+      "Assigned Analyst",
+
+      "Date"
+
+    ],
+
+    "actions": [
+
+      "Refresh",
+
+      "Export",
+
+      "Bulk Assign",
+
+      "Bulk Close",
+
+      "Bulk Acknowledge"
+
+    ]
+
+  },
+
+  "main_table": {
+
+    "title": "Security Alerts",
+
+    "columns": [
+
+      "Severity",
+
+      "Alert ID",
+
+      "Alert Type",
+
+      "User",
+
+      "Device",
+
+      "Branch",
+
+      "Created Time",
+
+      "Status",
+
+      "Assigned To"
+
+    ],
+
+    "sorting": true,
+
+    "pagination": true,
+
+    "row_selection": true,
+
+    "click_row": "Open Alert Details"
+
+  },
+
+  "alert_details_panel": {
+
+    "position": "Right Drawer",
+
+    "sections": [
+
+      "Alert Summary",
+
+      "Description",
+
+      "Timeline",
+
+      "Affected User",
+
+      "Affected Device",
+
+      "Related Events",
+
+      "Related Alerts",
+
+      "Evidence",
+
+      "MITRE ATT&CK Mapping",
+
+      "Risk Information",
+
+      "Response Actions",
+
+      "Comments"
+
+    ]
+
+  },
+
+  "quick_actions": [
+
+    "Investigate",
+
+    "Assign Analyst",
+
+    "Acknowledge",
+
+    "Escalate",
+
+    "Create Incident",
+
+    "Block User",
+
+    "Disable Device",
+
+    "Terminate Session",
+
+    "Mark False Positive",
+
+    "Close Alert"
+
+  ],
+
+  "alert_types": [
+
+    "Failed Login",
+
+    "Brute Force Attempt",
+
+    "Privilege Escalation",
+
+    "Sensitive File Access",
+
+    "Database Export",
+
+    "USB Connected",
+
+    "Unauthorized Device",
+
+    "Policy Violation",
+
+    "Multiple Failed MFA",
+
+    "Impossible Travel",
+
+    "Abnormal Login Time",
+
+    "Large File Download",
+
+    "Multiple Password Resets",
+
+    "New Administrator Created",
+
+    "Firewall Configuration Changed",
+
+    "VPN Login",
+
+    "Suspicious Process",
+
+    "Endpoint Offline"
+
+  ],
+
+  "severity": [
+
+    "Critical",
+
+    "High",
+
+    "Medium",
+
+    "Low",
+
+    "Informational"
+
+  ],
+
+  "status": [
+
+    "New",
+
+    "Acknowledged",
+
+    "Assigned",
+
+    "Investigating",
+
+    "Resolved",
+
+    "Closed",
+
+    "False Positive"
+
+  ],
+
+  "charts": [
+
+    "Alerts by Severity",
+
+    "Alerts by Branch",
+
+    "Alerts by Type",
+
+    "Alerts by Time",
+
+    "Alerts by Department"
+
+  ],
+
+  "interactions": {
+
+    "click_user": "Open User Profile",
+
+    "click_device": "Open Device Profile",
+
+    "click_branch": "Open Branch Dashboard",
+
+    "click_incident": "Open Incident",
+
+    "click_timeline": "Open Timeline",
+
+    "click_event": "Open Live Monitoring"
+
+  },
+
+  "prototype": {
+
+    "mock_data": true,
+
+    "generate_random_alerts": true,
+
+    "simulate_alert_updates": true,
+
+    "simulate_status_changes": true,
+
+    "auto_refresh": true
+
+  },
+
+  "future_features": [
+
+    "AI Root Cause Analysis",
+
+    "AI Alert Correlation",
+
+    "Threat Intelligence Correlation",
+
+    "Automatic Priority Scoring",
+
+    "AI Suggested Response",
+
+    "AI False Positive Detection"
+
+  ],
+
+  "design_guidelines": [
+
+    "Follow project Design System.",
+
+    "Alert table is the primary focus.",
+
+    "Support dark theme only.",
+
+    "Every alert row should be clickable.",
+
+    "Use colored severity badges.",
+
+    "Allow bulk actions.",
+
+    "Support loading, empty and error states.",
+
+    "Keep interactions smooth and under 200ms.",
+
+    "Use Lucide icons.",
+
+    "Maintain enterprise appearance."
+  ]
+}

@@ -1,0 +1,496 @@
+{
+  "project": {
+    "name": "tRex Sec",
+    "screen": "Dashboard",
+    "version": "1.0",
+    "goal": "Design and build a premium enterprise Security Operations Center (SOC) dashboard for Bank of Maharashtra. The dashboard must feel like software used by a real bank SOC team rather than a generic admin dashboard."
+  },
+
+  "important_rules": {
+    "do_not_copy_reference_layout": true,
+    "only_use_reference_color_palette": true,
+    "create_unique_layout": true,
+    "professional": true,
+    "enterprise": true,
+    "minimal": true,
+    "modern": true,
+    "dashboard_is_the_main_focus": true
+  },
+
+  "theme": {
+    "mode": "dark",
+    "background": "#0B0B0C",
+    "sidebar": "#101010",
+    "topbar": "#111111",
+    "card": "#171717",
+    "border": "#282828",
+    "primary": "#FF5A3C",
+    "success": "#22C55E",
+    "warning": "#F59E0B",
+    "critical": "#EF4444",
+    "info": "#3B82F6",
+    "textPrimary": "#FFFFFF",
+    "textSecondary": "#B3B3B3",
+    "roundedCorners": true,
+    "largeSpacing": true,
+    "subtleShadows": true
+  },
+
+  "layout": {
+    "type": "Sidebar + Top Navigation + Scrollable Dashboard",
+    "responsive": true,
+    "desktopFirst": true,
+    "widgetSpacing": 24,
+    "cardRadius": 18
+  },
+
+  "sidebar": {
+    "collapsible": true,
+    "defaultCollapsed": false,
+    "items": [
+      "Dashboard",
+      "Live Monitoring",
+      "Alerts",
+      "Incident Center",
+      "Behavior Analytics",
+      "Risk Engine",
+      "Privileged Access",
+      "Users",
+      "Devices",
+      "Endpoints",
+      "Session Monitoring",
+      "Threat Intelligence",
+      "Forensics",
+      "Policies",
+      "Approvals",
+      "Audit Logs",
+      "Compliance",
+      "Reports",
+      "Notifications",
+      "Integrations",
+      "Settings"
+    ],
+    "onlyDashboardFunctional": true
+  },
+
+  "topbar": {
+    "left": [
+      "Global Search"
+    ],
+    "center": [
+      "Current Organization : Bank of Maharashtra"
+    ],
+    "right": [
+      "Notification Bell",
+      "Theme Switch",
+      "User Profile"
+    ]
+  },
+
+  "dashboard": {
+
+    "title": "Security Operations Center",
+
+    "subtitle": "Real-time security posture of Bank of Maharashtra",
+
+    "sections": [
+
+      {
+
+        "name": "Security Overview",
+
+        "layout": "6 Cards",
+
+        "cards": [
+
+          "Overall Security Status",
+
+          "Overall Risk Score",
+
+          "Critical Alerts",
+
+          "Open Incidents",
+
+          "Privileged Sessions",
+
+          "Connected Devices"
+
+        ]
+
+      },
+
+      {
+
+        "name": "Interactive India Branch Map",
+
+        "type": "Map",
+
+        "size": "Large",
+
+        "description": "Display an interactive dark-themed map of India showing all Bank of Maharashtra branches. Each branch should have a status marker indicating its live security posture.",
+
+        "marker": {
+
+          "showBranchName": true,
+
+          "showThreatCount": true,
+
+          "showRiskScore": true,
+
+          "showEmployees": true,
+
+          "showStatusColor": true
+
+        },
+
+        "statusColors": {
+
+          "Normal": "Green",
+
+          "Suspicious": "Yellow",
+
+          "High": "Orange",
+
+          "Critical": "Red"
+
+        },
+
+        "hover": [
+
+          "Branch Name",
+
+          "Branch Code",
+
+          "City",
+
+          "Threat Count",
+
+          "Risk Score",
+
+          "Employees Online",
+
+          "Connected Devices",
+
+          "Open Incidents",
+
+          "Privileged Sessions",
+
+          "Last Updated"
+
+        ],
+
+        "clickAction": "Navigate to Branch Details Page",
+
+        "animation": "Soft Pulse Only For Critical Branches"
+
+      },
+
+      {
+
+        "name": "Live Threat Feed",
+
+        "type": "Live Activity",
+
+        "position": "Left",
+
+        "events": [
+
+          "User Login",
+
+          "Failed Login",
+
+          "Privilege Escalation",
+
+          "Sensitive File Access",
+
+          "USB Connected",
+
+          "Password Reset",
+
+          "Policy Change",
+
+          "Device Connected"
+
+        ]
+
+      },
+
+      {
+
+        "name": "High Risk Users",
+
+        "type": "Table",
+
+        "columns": [
+
+          "Employee",
+
+          "Department",
+
+          "Branch",
+
+          "Risk Score",
+
+          "Last Activity",
+
+          "Status"
+
+        ],
+
+        "rowAction": "Open User Profile"
+
+      },
+
+      {
+
+        "name": "Privileged Sessions",
+
+        "type": "Table",
+
+        "columns": [
+
+          "Administrator",
+
+          "Server",
+
+          "Session Duration",
+
+          "Approval",
+
+          "Risk",
+
+          "Terminate"
+
+        ]
+
+      },
+
+      {
+
+        "name": "Device Health",
+
+        "type": "Donut Chart + Table",
+
+        "show": [
+
+          "Healthy",
+
+          "Warning",
+
+          "Critical",
+
+          "Offline"
+
+        ]
+
+      },
+
+      {
+
+        "name": "Recent Alerts",
+
+        "type": "Table",
+
+        "columns": [
+
+          "Severity",
+
+          "Alert",
+
+          "User",
+
+          "Time",
+
+          "Status"
+
+        ]
+
+      },
+
+      {
+
+        "name": "Incident Queue",
+
+        "type": "Cards",
+
+        "show": [
+
+          "Open",
+
+          "Investigating",
+
+          "Resolved",
+
+          "Escalated"
+
+        ]
+
+      },
+
+      {
+
+        "name": "Branch Status",
+
+        "type": "Table",
+
+        "columns": [
+
+          "Branch",
+
+          "Employees",
+
+          "Devices",
+
+          "Threats",
+
+          "Incidents",
+
+          "Risk",
+
+          "Status"
+
+        ]
+
+      }
+
+    ]
+
+  },
+
+  "dashboardInteractions": {
+
+    "clickingRiskCard": "Open Risk Engine",
+
+    "clickingAlertCard": "Open Alert Center",
+
+    "clickingIncidentCard": "Open Incident Center",
+
+    "clickingDeviceCard": "Open Devices",
+
+    "clickingPrivilegeCard": "Open Privileged Sessions",
+
+    "clickingMapMarker": "Open Branch Dashboard",
+
+    "clickingUser": "Open User Profile",
+
+    "clickingIncident": "Open Incident",
+
+    "clickingAlert": "Open Alert"
+
+  },
+
+  "charts": [
+
+    "Risk Gauge",
+
+    "Donut Chart",
+
+    "Area Chart",
+
+    "Line Chart",
+
+    "Timeline",
+
+    "Bar Chart"
+
+  ],
+
+  "widgets": {
+
+    "draggable": true,
+
+    "resizable": true,
+
+    "rememberLayout": true
+
+  },
+
+  "globalFeatures": [
+
+    "Breadcrumb Navigation",
+
+    "Global Search",
+
+    "Notification Center",
+
+    "Keyboard Shortcut Support",
+
+    "Refresh Dashboard",
+
+    "Fullscreen Widgets",
+
+    "Export Widget Data",
+
+    "Responsive Layout",
+
+    "Loading Skeleton",
+
+    "Empty State",
+
+    "Error State"
+
+  ],
+
+  "prototype": {
+
+    "useMockData": true,
+
+    "simulateRealtime": true,
+
+    "simulateThreatUpdates": true,
+
+    "simulateBranchUpdates": true,
+
+    "simulateAlertGeneration": true,
+
+    "simulateUserActivity": true
+
+  },
+
+  "excludeForNow": [
+
+    "AI Copilot",
+
+    "LLM Integration",
+
+    "AI Recommendations",
+
+    "Natural Language Search",
+
+    "Quantum Security Features",
+
+    "Predictive Analytics",
+
+    "Threat Intelligence Feeds"
+
+  ],
+
+  "designGuidelines": [
+
+    "Never look like a Bootstrap admin panel.",
+
+    "Avoid visual clutter.",
+
+    "Use large premium cards.",
+
+    "Maintain consistent spacing.",
+
+    "Use only the provided color palette.",
+
+    "Prioritize readability.",
+
+    "Use Lucide icons.",
+
+    "Every card should be clickable.",
+
+    "Dashboard should feel like a Mission Control Center.",
+
+    "All widgets should have hover states.",
+
+    "Use smooth animations under 200ms.",
+
+    "The India map should be the visual centerpiece of the dashboard.",
+
+    "All other sidebar pages should exist but remain placeholder pages for future implementation."
+  ]
+}

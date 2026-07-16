@@ -1,0 +1,312 @@
+{
+  "project": {
+    "name": "tRex Sec",
+    "screen": "Branch Dashboard",
+    "version": "1.0",
+    "goal": "Provide a complete security overview of an individual Bank of Maharashtra branch, including employees, devices, privileged access, incidents, alerts, and branch-wide security posture."
+  },
+
+  "important_rules": {
+    "follow_design_system": true,
+    "follow_information_architecture": true,
+    "dark_theme_only": true,
+    "enterprise_design": true,
+    "prototype_with_mock_data": true,
+    "future_ai_ready": true,
+    "unique_layout": true,
+    "focus_on_branch_operations": true
+  },
+
+  "layout": {
+    "type": "Sidebar + Topbar + Branch Security Workspace",
+    "responsive": true,
+    "desktop_first": true
+  },
+
+  "page": {
+    "title": "Branch Security Dashboard",
+    "subtitle": "Real-time operational security overview for a selected Bank of Maharashtra branch."
+  },
+
+  "branch_selector": {
+    "default": "Pune Main Branch",
+    "searchable": true,
+    "dropdown": true,
+    "show_branch_code": true,
+    "show_city": true,
+    "show_state": true
+  },
+
+  "summary_cards": [
+    {
+      "title": "Branch Risk Score",
+      "type": "Risk Gauge"
+    },
+    {
+      "title": "Employees Online",
+      "color": "success"
+    },
+    {
+      "title": "Connected Devices",
+      "color": "primary"
+    },
+    {
+      "title": "Active Alerts",
+      "color": "warning"
+    },
+    {
+      "title": "Open Incidents",
+      "color": "critical"
+    },
+    {
+      "title": "Privileged Sessions",
+      "color": "info"
+    }
+  ],
+
+  "toolbar": {
+    "global_search": true,
+    "filters": [
+      "Department",
+      "Employee",
+      "Device",
+      "Risk Level",
+      "Status",
+      "Date"
+    ],
+    "actions": [
+      "Refresh",
+      "Export Report",
+      "View Timeline",
+      "Reset Filters"
+    ]
+  },
+
+  "widgets": [
+
+    {
+      "title": "Branch Security Overview",
+      "type": "Interactive Overview Card",
+      "show": [
+        "Branch Name",
+        "Branch Code",
+        "Manager",
+        "City",
+        "State",
+        "Current Risk",
+        "Security Status"
+      ]
+    },
+
+    {
+      "title": "Employees",
+      "type": "Table",
+      "columns": [
+        "Employee",
+        "Department",
+        "Role",
+        "Risk Score",
+        "Current Status"
+      ]
+    },
+
+    {
+      "title": "Connected Devices",
+      "type": "Table",
+      "columns": [
+        "Hostname",
+        "Assigned User",
+        "Operating System",
+        "Trust Score",
+        "Health"
+      ]
+    },
+
+    {
+      "title": "Active Alerts",
+      "type": "Table"
+    },
+
+    {
+      "title": "Open Incidents",
+      "type": "Table"
+    },
+
+    {
+      "title": "Live Branch Activity",
+      "type": "Timeline"
+    },
+
+    {
+      "title": "Department Risk Comparison",
+      "type": "Bar Chart"
+    },
+
+    {
+      "title": "Device Trust Distribution",
+      "type": "Donut Chart"
+    },
+
+    {
+      "title": "Security Trend",
+      "type": "Area Chart"
+    }
+
+  ],
+
+  "quick_actions": [
+
+    "Open Live Monitoring",
+
+    "Open Alerts",
+
+    "Open Incidents",
+
+    "Open Behavior Analytics",
+
+    "Open Risk Engine",
+
+    "Open Privileged Access",
+
+    "Generate Report"
+
+  ],
+
+  "branch_metrics": {
+
+    "show": [
+
+      "Employees",
+
+      "Devices",
+
+      "Departments",
+
+      "Critical Alerts",
+
+      "Resolved Alerts",
+
+      "Open Incidents",
+
+      "Resolved Incidents",
+
+      "Average Risk",
+
+      "Average Trust Score"
+
+    ]
+
+  },
+
+  "branch_activity": [
+
+    "Employee Login",
+
+    "Employee Logout",
+
+    "USB Connected",
+
+    "Database Access",
+
+    "Privilege Request",
+
+    "VPN Login",
+
+    "Password Reset",
+
+    "Sensitive File Access",
+
+    "Policy Violation",
+
+    "Device Connected"
+
+  ],
+
+  "charts": [
+
+    "Risk Trend",
+
+    "Device Trust",
+
+    "Department Risk",
+
+    "Incident Trend",
+
+    "Alert Trend",
+
+    "Employee Activity"
+
+  ],
+
+  "interactions": {
+
+    "click_employee": "Open User",
+
+    "click_device": "Open Device Monitoring",
+
+    "click_alert": "Open Alert Center",
+
+    "click_incident": "Open Incident Center",
+
+    "click_department": "Filter Dashboard",
+
+    "click_chart": "Drill Down"
+
+  },
+
+  "prototype": {
+
+    "mock_data": true,
+
+    "simulate_branch_activity": true,
+
+    "simulate_live_events": true,
+
+    "simulate_device_updates": true,
+
+    "simulate_alert_generation": true,
+
+    "auto_refresh": true
+
+  },
+
+  "future_features": [
+
+    "Branch Security Ranking",
+
+    "Branch Comparison",
+
+    "AI Branch Summary",
+
+    "Branch Compliance Score",
+
+    "Security Forecast",
+
+    "Digital Twin",
+
+    "Cross Branch Attack Correlation"
+
+  ],
+
+  "design_guidelines": [
+
+    "Follow Design System.",
+
+    "Use the same dark theme throughout.",
+
+    "Dashboard should feel like a dedicated Mini SOC.",
+
+    "Every widget should be clickable.",
+
+    "Support drill-down interactions.",
+
+    "Use smooth animations below 200ms.",
+
+    "Maintain enterprise appearance.",
+
+    "Support loading, empty and error states.",
+
+    "Use Lucide icons only."
+
+  ]
+}

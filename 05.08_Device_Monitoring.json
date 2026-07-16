@@ -1,0 +1,335 @@
+{
+  "project": {
+    "name": "tRex Sec",
+    "screen": "Device Monitoring",
+    "version": "1.0",
+    "goal": "Build an enterprise-grade Device Monitoring Center to provide complete visibility into all devices connected to the banking infrastructure. Monitor device health, security posture, endpoint activity, trust level, privileged access, and suspicious behavior."
+  },
+
+  "important_rules": {
+    "follow_design_system": true,
+    "follow_information_architecture": true,
+    "dark_theme_only": true,
+    "enterprise_design": true,
+    "prototype_with_mock_data": true,
+    "future_ai_ready": true,
+    "unique_layout": true,
+    "focus_on_security": true
+  },
+
+  "layout": {
+    "type": "Sidebar + Topbar + Monitoring Workspace",
+    "responsive": true,
+    "desktop_first": true
+  },
+
+  "page": {
+    "title": "Device Monitoring",
+    "subtitle": "Real-time visibility into enterprise endpoints and connected devices."
+  },
+
+  "summary_cards": [
+    {
+      "title": "Total Devices",
+      "color": "primary"
+    },
+    {
+      "title": "Healthy Devices",
+      "color": "success"
+    },
+    {
+      "title": "At Risk Devices",
+      "color": "warning"
+    },
+    {
+      "title": "Compromised Devices",
+      "color": "critical"
+    },
+    {
+      "title": "Offline Devices",
+      "color": "info"
+    },
+    {
+      "title": "Unknown Devices",
+      "color": "warning"
+    }
+  ],
+
+  "toolbar": {
+    "global_search": true,
+    "filters": [
+      "Branch",
+      "Department",
+      "Operating System",
+      "Device Type",
+      "Health",
+      "Trust Score",
+      "Risk Level",
+      "Status"
+    ],
+    "actions": [
+      "Refresh",
+      "Export",
+      "Disconnect Device",
+      "Isolate Device",
+      "Reset Filters"
+    ]
+  },
+
+  "widgets": [
+
+    {
+      "title": "Enterprise Device Inventory",
+      "type": "Table",
+      "columns": [
+        "Hostname",
+        "Assigned User",
+        "Branch",
+        "Operating System",
+        "Health",
+        "Trust Score",
+        "Risk",
+        "Status"
+      ],
+      "clickAction": "Open Device Drawer"
+    },
+
+    {
+      "title": "Device Health Distribution",
+      "type": "Donut Chart"
+    },
+
+    {
+      "title": "Operating System Distribution",
+      "type": "Bar Chart"
+    },
+
+    {
+      "title": "Device Activity Timeline",
+      "type": "Timeline"
+    },
+
+    {
+      "title": "Recent Device Events",
+      "type": "Live Feed"
+    },
+
+    {
+      "title": "Branch Device Status",
+      "type": "Heatmap"
+    }
+
+  ],
+
+  "device_events": [
+
+    "Device Boot",
+
+    "Device Shutdown",
+
+    "USB Connected",
+
+    "USB Removed",
+
+    "Application Installed",
+
+    "Application Removed",
+
+    "Device Login",
+
+    "Device Logout",
+
+    "VPN Connected",
+
+    "VPN Disconnected",
+
+    "Unknown Device Connected",
+
+    "Security Policy Updated",
+
+    "Firewall Disabled",
+
+    "Antivirus Disabled",
+
+    "Network Change",
+
+    "High CPU Usage",
+
+    "Unauthorized Software"
+
+  ],
+
+  "device_drawer": {
+
+    "enabled": true,
+
+    "position": "Right",
+
+    "width": "45%",
+
+    "sections": [
+
+      "Device Summary",
+
+      "Assigned Employee",
+
+      "Operating System",
+
+      "Hardware Information",
+
+      "Installed Applications",
+
+      "Recent Device Events",
+
+      "USB History",
+
+      "Authentication History",
+
+      "Security Status",
+
+      "Risk Summary",
+
+      "Related Alerts",
+
+      "Related Incidents"
+
+    ],
+
+    "quick_actions": [
+
+      "Open User",
+
+      "Open Incident",
+
+      "Open Risk Engine",
+
+      "Disconnect Device",
+
+      "Isolate Device",
+
+      "View Timeline"
+
+    ]
+
+  },
+
+  "device_health": {
+
+    "levels": [
+
+      "Healthy",
+
+      "Warning",
+
+      "Critical",
+
+      "Offline"
+
+    ]
+  },
+
+  "trust_score": {
+
+    "range": "0-100",
+
+    "levels": {
+
+      "0-25": "Untrusted",
+
+      "26-50": "Low Trust",
+
+      "51-75": "Moderate Trust",
+
+      "76-100": "Trusted"
+
+    }
+  },
+
+  "charts": [
+
+    "Device Health",
+
+    "OS Distribution",
+
+    "Trust Score Distribution",
+
+    "Branch Comparison",
+
+    "Activity Trend"
+
+  ],
+
+  "interactions": {
+
+    "click_user": "Open User",
+
+    "click_branch": "Open Branch Dashboard",
+
+    "click_alert": "Open Alert Center",
+
+    "click_incident": "Open Incident Center",
+
+    "click_device": "Open Device Drawer"
+
+  },
+
+  "prototype": {
+
+    "mock_data": true,
+
+    "simulate_device_events": true,
+
+    "simulate_health_updates": true,
+
+    "simulate_trust_score_changes": true,
+
+    "simulate_online_offline_status": true,
+
+    "auto_refresh": true
+
+  },
+
+  "future_features": [
+
+    "Hardware Fingerprinting",
+
+    "TPM Health Monitoring",
+
+    "Secure Boot Verification",
+
+    "Device Certificate Validation",
+
+    "Memory Integrity Monitoring",
+
+    "Kernel Integrity Monitoring",
+
+    "Endpoint Detection Agent",
+
+    "Device Behavior Analytics",
+
+    "Continuous Device Authentication"
+
+  ],
+
+  "design_guidelines": [
+
+    "Follow Design System.",
+
+    "Prioritize security posture over inventory management.",
+
+    "Every device row should be clickable.",
+
+    "Use trust score colors consistently.",
+
+    "Maintain enterprise appearance.",
+
+    "Support loading, empty and error states.",
+
+    "Keep animations under 200ms.",
+
+    "Use Lucide icons.",
+
+    "Avoid visual clutter."
+
+  ]
+}

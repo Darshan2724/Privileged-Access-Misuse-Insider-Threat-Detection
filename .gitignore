@@ -12,9 +12,6 @@ dist-ssr/
 # Vite output
 .vite/
 
-# Prompt files
-0*.json
-
 # Logs
 logs
 *.log

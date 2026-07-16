@@ -1,0 +1,538 @@
+{
+  "project": {
+    "name": "tRex Sec",
+    "screen": "Live Monitoring",
+    "version": "1.0",
+    "goal": "Build a real-time Security Operations Center monitoring console for Bank of Maharashtra. This page should continuously display security events, endpoint activity, privileged sessions, user actions, branch activity, and system health. It should feel like an enterprise SOC monitoring screen rather than a traditional dashboard."
+  },
+
+  "important_rules": {
+    "follow_design_system": true,
+    "follow_color_palette": true,
+    "dark_theme_only": true,
+    "enterprise_design": true,
+    "avoid_visual_clutter": true,
+    "real_time_experience": true,
+    "prototype_with_mock_data": true,
+    "future_ai_ready": true
+  },
+
+  "layout": {
+    "type": "Sidebar + Topbar + Multi Widget Grid",
+    "responsive": true,
+    "desktop_first": true,
+    "auto_refresh": true,
+    "refresh_interval_seconds": 2
+  },
+
+  "page": {
+    "title": "Live Monitoring",
+    "subtitle": "Real-time visibility into security events across Bank of Maharashtra"
+  },
+
+  "top_summary_cards": [
+    {
+      "title": "Live Users",
+      "icon": "users",
+      "color": "info"
+    },
+    {
+      "title": "Online Devices",
+      "icon": "monitor",
+      "color": "success"
+    },
+    {
+      "title": "Active Sessions",
+      "icon": "activity",
+      "color": "primary"
+    },
+    {
+      "title": "Events / Minute",
+      "icon": "pulse",
+      "color": "warning"
+    },
+    {
+      "title": "Failed Logins",
+      "icon": "shield-alert",
+      "color": "critical"
+    },
+    {
+      "title": "Threat Events",
+      "icon": "triangle-alert",
+      "color": "critical"
+    }
+  ],
+
+  "toolbar": {
+
+    "show_global_filters": true,
+
+    "filters": [
+
+      "Date",
+
+      "Severity",
+
+      "Branch",
+
+      "Department",
+
+      "User",
+
+      "Device",
+
+      "Operating System",
+
+      "IP Address",
+
+      "Event Type"
+
+    ],
+
+    "actions": [
+
+      "Pause Live",
+
+      "Resume",
+
+      "Playback x1",
+
+      "Playback x2",
+
+      "Playback x5",
+
+      "Refresh",
+
+      "Export",
+
+      "Fullscreen"
+
+    ]
+
+  },
+
+  "widgets": [
+
+    {
+
+      "title": "Real-Time Event Stream",
+
+      "type": "Live Feed",
+
+      "size": "Large",
+
+      "autoScroll": true,
+
+      "columns": [
+
+        "Time",
+
+        "Severity",
+
+        "Event",
+
+        "User",
+
+        "Branch",
+
+        "Device",
+
+        "Status"
+
+      ],
+
+      "rowActions": [
+
+        "Investigate",
+
+        "Create Incident",
+
+        "Block User",
+
+        "Block Device",
+
+        "View Timeline"
+
+      ]
+
+    },
+
+    {
+
+      "title": "Live Activity Timeline",
+
+      "type": "Timeline",
+
+      "orientation": "Vertical",
+
+      "events": [
+
+        "User Login",
+
+        "Failed Login",
+
+        "Password Reset",
+
+        "Privilege Request",
+
+        "Sensitive File Access",
+
+        "USB Connected",
+
+        "Policy Modified",
+
+        "Device Connected",
+
+        "Application Started",
+
+        "Application Closed"
+
+      ]
+
+    },
+
+    {
+
+      "title": "Active User Sessions",
+
+      "type": "Table",
+
+      "columns": [
+
+        "User",
+
+        "Department",
+
+        "Branch",
+
+        "Session ID",
+
+        "Login Time",
+
+        "Duration",
+
+        "Risk",
+
+        "Status"
+
+      ],
+
+      "actions": [
+
+        "View User",
+
+        "Terminate Session",
+
+        "View Timeline"
+
+      ]
+
+    },
+
+    {
+
+      "title": "Connected Devices",
+
+      "type": "Table",
+
+      "columns": [
+
+        "Hostname",
+
+        "Operating System",
+
+        "Branch",
+
+        "Health",
+
+        "CPU",
+
+        "RAM",
+
+        "Status",
+
+        "Threat Count"
+
+      ],
+
+      "actions": [
+
+        "Open Device",
+
+        "Disconnect",
+
+        "Investigate"
+
+      ]
+
+    },
+
+    {
+
+      "title": "Live Branch Activity",
+
+      "type": "Cards",
+
+      "show": [
+
+        "Branch Name",
+
+        "Current Events",
+
+        "Employees Online",
+
+        "Devices Online",
+
+        "Threat Count",
+
+        "Risk Score"
+
+      ],
+
+      "clickAction": "Open Branch Dashboard"
+
+    },
+
+    {
+
+      "title": "Current Privileged Sessions",
+
+      "type": "Table",
+
+      "columns": [
+
+        "Administrator",
+
+        "Target Server",
+
+        "Session Duration",
+
+        "Approval",
+
+        "Risk",
+
+        "Status"
+
+      ],
+
+      "actions": [
+
+        "Terminate",
+
+        "View Session",
+
+        "Investigate"
+
+      ]
+
+    },
+
+    {
+
+      "title": "Login Monitor",
+
+      "type": "Statistics",
+
+      "show": [
+
+        "Successful",
+
+        "Failed",
+
+        "Blocked",
+
+        "MFA",
+
+        "Password Reset"
+
+      ]
+
+    },
+
+    {
+
+      "title": "System Performance",
+
+      "type": "Charts",
+
+      "charts": [
+
+        "Events Per Minute",
+
+        "Threat Trend",
+
+        "Logins Per Hour",
+
+        "Branch Activity",
+
+        "Network Activity"
+
+      ]
+
+    }
+
+  ],
+
+  "live_event_types": [
+
+    "User Login",
+
+    "User Logout",
+
+    "Failed Login",
+
+    "Password Changed",
+
+    "Password Reset",
+
+    "Privilege Escalation",
+
+    "Role Assignment",
+
+    "Sensitive File Access",
+
+    "Database Access",
+
+    "Database Export",
+
+    "USB Connected",
+
+    "USB Removed",
+
+    "New Device Connected",
+
+    "Endpoint Offline",
+
+    "Endpoint Online",
+
+    "Policy Updated",
+
+    "Firewall Rule Changed",
+
+    "VPN Login",
+
+    "VPN Disconnect",
+
+    "Application Started",
+
+    "Application Closed",
+
+    "Network Connection",
+
+    "Service Restarted",
+
+    "Account Locked",
+
+    "Account Disabled"
+
+  ],
+
+  "severity_levels": [
+
+    "Critical",
+
+    "High",
+
+    "Medium",
+
+    "Low",
+
+    "Information"
+
+  ],
+
+  "interactions": {
+
+    "click_user": "Open User Profile",
+
+    "click_device": "Open Device Profile",
+
+    "click_branch": "Open Branch Dashboard",
+
+    "click_incident": "Open Incident Center",
+
+    "click_alert": "Open Alert Center",
+
+    "click_session": "Open Session Monitoring",
+
+    "click_privileged_session": "Open Privileged Access"
+
+  },
+
+  "animations": {
+
+    "new_events_slide_in": true,
+
+    "cards_update_smoothly": true,
+
+    "timeline_updates_live": true,
+
+    "status_badges_animate": true,
+
+    "event_feed_auto_scroll": true
+
+  },
+
+  "prototype": {
+
+    "mock_data": true,
+
+    "simulate_real_time": true,
+
+    "generate_random_events": true,
+
+    "generate_random_logins": true,
+
+    "generate_branch_activity": true,
+
+    "generate_device_updates": true,
+
+    "generate_session_updates": true
+
+  },
+
+  "future_features": [
+
+    "AI Event Correlation",
+
+    "AI Threat Detection",
+
+    "Behavior Analytics",
+
+    "Risk Prediction",
+
+    "Natural Language Search",
+
+    "MITRE ATTACK Mapping",
+
+    "Threat Intelligence Feed",
+
+    "AI Incident Summary"
+
+  ],
+
+  "design_guidelines": [
+
+    "Follow the project Design System.",
+
+    "Maintain consistent spacing and typography.",
+
+    "Use the same dark color palette as Dashboard.",
+
+    "Avoid duplicate widgets from Dashboard.",
+
+    "Prioritize readability over visual effects.",
+
+    "Use Lucide icons.",
+
+    "Every table should support sorting and filtering.",
+
+    "Every row should be clickable.",
+
+    "Support loading, empty, and error states.",
+
+    "Keep transitions under 200ms.",
+
+    "Use mock data while keeping the structure ready for backend APIs."
+  ]
+}

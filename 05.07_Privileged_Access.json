@@ -1,0 +1,417 @@
+{
+  "project": {
+    "name": "tRex Sec",
+    "screen": "Privileged Access",
+    "version": "1.0",
+    "goal": "Build an enterprise-grade Privileged Access Management dashboard to monitor, control, approve, and investigate privileged account activity across the organization. The dashboard should provide complete visibility into privileged users, administrative sessions, privilege requests, approvals, and critical administrative actions."
+  },
+
+  "important_rules": {
+    "follow_design_system": true,
+    "follow_information_architecture": true,
+    "dark_theme_only": true,
+    "enterprise_design": true,
+    "prototype_with_mock_data": true,
+    "future_ai_ready": true,
+    "unique_layout": true,
+    "focus_on_privileged_accounts": true
+  },
+
+  "layout": {
+    "type": "Sidebar + Topbar + Multi Widget Workspace",
+    "responsive": true,
+    "desktop_first": true
+  },
+
+  "page": {
+    "title": "Privileged Access Center",
+    "subtitle": "Monitor and manage privileged identities, approvals and administrative activity."
+  },
+
+  "summary_cards": [
+    {
+      "title": "Privileged Accounts",
+      "color": "primary"
+    },
+    {
+      "title": "Active Admin Sessions",
+      "color": "info"
+    },
+    {
+      "title": "Pending Approvals",
+      "color": "warning"
+    },
+    {
+      "title": "Expired Privileges",
+      "color": "critical"
+    },
+    {
+      "title": "Emergency Access",
+      "color": "warning"
+    },
+    {
+      "title": "Critical Actions Today",
+      "color": "critical"
+    }
+  ],
+
+  "toolbar": {
+
+    "global_search": true,
+
+    "filters": [
+
+      "Branch",
+
+      "Department",
+
+      "Privilege Level",
+
+      "Account Type",
+
+      "Approval Status",
+
+      "Session Status",
+
+      "Risk Level",
+
+      "Date"
+
+    ],
+
+    "actions": [
+
+      "Request Access",
+
+      "Approve",
+
+      "Reject",
+
+      "Refresh",
+
+      "Export",
+
+      "Reset Filters"
+
+    ]
+
+  },
+
+  "widgets": [
+
+    {
+
+      "title": "Privileged Accounts",
+
+      "type": "Table",
+
+      "columns": [
+
+        "Administrator",
+
+        "Role",
+
+        "Branch",
+
+        "Privilege Level",
+
+        "Current Status",
+
+        "Risk",
+
+        "Last Login"
+
+      ],
+
+      "clickAction": "Open Account Drawer"
+
+    },
+
+    {
+
+      "title": "Live Administrative Sessions",
+
+      "type": "Table",
+
+      "columns": [
+
+        "Administrator",
+
+        "Target Server",
+
+        "Start Time",
+
+        "Duration",
+
+        "Approval",
+
+        "Risk"
+
+      ]
+
+    },
+
+    {
+
+      "title": "Pending Privilege Requests",
+
+      "type": "Table",
+
+      "columns": [
+
+        "Employee",
+
+        "Requested Role",
+
+        "Requested Resource",
+
+        "Reason",
+
+        "Approval Status"
+
+      ]
+
+    },
+
+    {
+
+      "title": "Privilege Usage",
+
+      "type": "Bar Chart"
+
+    },
+
+    {
+
+      "title": "Administrative Activity Timeline",
+
+      "type": "Timeline"
+
+    },
+
+    {
+
+      "title": "Critical Administrative Actions",
+
+      "type": "Table"
+
+    }
+
+  ],
+
+  "privileged_actions": [
+
+    "Privilege Elevation",
+
+    "Role Assignment",
+
+    "Role Removal",
+
+    "Database Export",
+
+    "Database Backup",
+
+    "Server Login",
+
+    "Firewall Change",
+
+    "Policy Update",
+
+    "Certificate Rotation",
+
+    "Password Reset",
+
+    "Service Restart",
+
+    "System Shutdown",
+
+    "Application Deployment",
+
+    "User Creation",
+
+    "User Deletion"
+
+  ],
+
+  "approval_workflow": {
+
+    "steps": [
+
+      "Request Submitted",
+
+      "Manager Approval",
+
+      "Security Approval",
+
+      "Access Granted",
+
+      "Access Revoked"
+
+    ],
+
+    "show_timeline": true
+
+  },
+
+  "account_drawer": {
+
+    "enabled": true,
+
+    "position": "Right",
+
+    "width": "45%",
+
+    "sections": [
+
+      "Administrator Summary",
+
+      "Assigned Roles",
+
+      "Privilege History",
+
+      "Login Timeline",
+
+      "Active Sessions",
+
+      "Critical Actions",
+
+      "Devices",
+
+      "Related Alerts",
+
+      "Related Incidents",
+
+      "Approval History"
+
+    ],
+
+    "quick_actions": [
+
+      "Approve Access",
+
+      "Reject Request",
+
+      "Terminate Session",
+
+      "Revoke Access",
+
+      "Reset Password",
+
+      "View Timeline",
+
+      "Open Incident"
+
+    ]
+
+  },
+
+  "session_monitor": {
+
+    "enabled": true,
+
+    "features": [
+
+      "Session Duration",
+
+      "Target Resource",
+
+      "Current Commands",
+
+      "Session Status",
+
+      "Terminate Session"
+
+    ]
+
+  },
+
+  "charts": [
+
+    "Privilege Distribution",
+
+    "Privilege Requests",
+
+    "Approval Timeline",
+
+    "Critical Actions",
+
+    "Administrative Activity Trend"
+
+  ],
+
+  "interactions": {
+
+    "click_account": "Open Administrator Drawer",
+
+    "click_session": "Open Session Details",
+
+    "click_request": "Open Approval Workflow",
+
+    "click_incident": "Open Incident Center",
+
+    "click_alert": "Open Alert Center",
+
+    "click_branch": "Open Branch Dashboard"
+
+  },
+
+  "prototype": {
+
+    "mock_data": true,
+
+    "simulate_admin_logins": true,
+
+    "simulate_privilege_requests": true,
+
+    "simulate_session_updates": true,
+
+    "simulate_admin_actions": true,
+
+    "auto_refresh": true
+
+  },
+
+  "future_features": [
+
+    "Just-In-Time Access",
+
+    "Session Recording",
+
+    "Command Playback",
+
+    "AI Privilege Recommendations",
+
+    "Adaptive Privilege Control",
+
+    "Zero Standing Privileges",
+
+    "Risk-Based Access Approval",
+
+    "Quantum Safe Credential Vault"
+
+  ],
+
+  "design_guidelines": [
+
+    "Follow Design System.",
+
+    "Focus on privileged identities instead of normal users.",
+
+    "Approval workflow must be visually clear.",
+
+    "Administrative sessions should always remain visible.",
+
+    "Every privileged account must be clickable.",
+
+    "Support loading, empty and error states.",
+
+    "Maintain enterprise appearance.",
+
+    "Keep animations below 200ms.",
+
+    "Use Lucide icons.",
+
+    "Avoid visual clutter."
+
+  ]
+}

@@ -45,6 +45,7 @@ import { useEffect, useLayoutEffect, useMemo, useRef, useState, createContext, u
 import { Navigate, Route, Routes, useLocation, useNavigate, useParams } from 'react-router-dom';
 import { Card, CardHeader, DataTable, SectionTitle, Badge, Button, Drawer, Input, MetricCard, SkeletonGrid, TableShell, toneForSeverity, BarChart, LineChart, DonutChart, Heatmap, Timeline, LiveFeed, BranchMap, NodeGraph, Paginator, EmptyState, getBranchTone, RiskGauge } from './lib/ui';
 import type { AlertRecord, DeviceRecord, IncidentRecord, PrivilegedAccountRecord, ReportRecord, UserRecord } from './lib/mockData';
+// @ts-expect-error Typescript doesn't know about pngs
 import logoImg from './assets/logo.png';
 import { branchActivity, branchComparison, branchData, branchRiskTrend, behaviorHeatmapData, departmentRisk, deviceData, deviceHealth, incidentData, incidentGraphLinks, incidentGraphNodes, liveFeed, loginStats, privilegedAccounts, reportData, riskDistribution, riskTrend, sessionData, highRiskUsers, alertsData, threatTrend } from './lib/mockData';
 import { globalFilters, quickActions, sidebarNavigation, specs, topbarNavigation, userProfileMenu } from './lib/specs';
@@ -441,7 +442,7 @@ function Shell({ userRole, onLogout }: { userRole: string; onLogout: () => void 
           <div className="page-head">
             <h1>{pageTitle}</h1>
             <div className="page-head-actions">
-              {quickActions.slice(0, 3).map((action) => (
+              {quickActions.slice(0, 3).map((action: any) => (
                 <Button key={action} tone="secondary" icon={<ArrowRight size={16} />} onClick={() => handleQuickAction(action)}>
                   {action}
                 </Button>
@@ -461,7 +462,7 @@ function Shell({ userRole, onLogout }: { userRole: string; onLogout: () => void 
 function RoutesOutlet() {
   return (
     <Routes>
-      <Route path="/dashboard" element={<DashboardPage />} />
+      <Route path="/dashboard" element={<DashboardPage userRole="Super Admin" />} />
       <Route path="/live-monitoring" element={<LiveMonitoringPage />} />
       <Route path="/alerts" element={<AlertsPage />} />
       <Route path="/incidents" element={<IncidentsPage />} />
@@ -496,7 +497,7 @@ function DropdownPanel({ title, items, onSelect }: { title: string; items: strin
     <div className="dropdown-panel">
       <strong>{title}</strong>
       <div>
-        {items.map((item) => (
+        {items.map((item: any) => (
           <button key={item} className="dropdown-item" onClick={() => onSelect?.(item)}>
             {item}
           </button>
@@ -1037,8 +1038,12 @@ function IncidentsPage() {
       severity: formData.get('severity') as 'High' | 'Medium' | 'Low',
       status: 'Open',
       owner: 'Unassigned',
-      branch: 'Corporate HQ',
-      created: 'Just now'
+      branch: formData.get('branch') as string,
+      created: new Date().toISOString(),
+      category: 'System',
+      user: 'Unknown',
+      device: 'Unknown',
+      summary: ''
     };
     setIncidents(prev => [newInc, ...prev]);
     setIsCreating(false);
@@ -1112,7 +1117,7 @@ function IncidentsPage() {
 
       <Drawer open={isCreating} title="Create Incident" subtitle="Log a new security incident." onClose={() => setIsCreating(false)}>
         <form onSubmit={handleCreateSubmit} className="drawer-section-grid" style={{ display: 'flex', flexDirection: 'column', gap: '16px' }}>
-          <label>Title<Input name="title" required placeholder="e.g. Suspicious Login Activity" /></label>
+          <label>Title<input name="title" required className="ui-input" placeholder="e.g. Suspicious Login Activity" style={{ width: '100%', padding: '0.5rem', background: 'var(--surface)', border: '1px solid var(--border)', color: 'var(--text)', borderRadius: '6px' }} /></label>
           <label>Priority
             <select name="priority" className="ui-input" required defaultValue="Medium">
               <option value="High">High</option>
@@ -1836,7 +1841,7 @@ function CompliancePage() {
         </Card>
         <Card interactive>
           <CardHeader title="Compliance by Framework" />
-          <DonutChart data={[{ label: 'Compliant', value: 3, color: 'var(--success)' }, { label: 'Partial', value: 2, color: 'var(--warning)' }, { label: 'In Progress', value: 1, color: 'var(--info)' }]} />
+          <DonutChart data={[{ label: 'Compliant', value: 3 }, { label: 'Partial', value: 2 }, { label: 'In Progress', value: 1 }]} />
         </Card>
         <Card interactive>
           <CardHeader title="Policy Enforcement Timeline" />

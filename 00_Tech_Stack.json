@@ -1,0 +1,50 @@
+{
+  "project": "tRex Sec",
+
+  "frontend": {
+    "framework": "Next.js 15",
+    "language": "TypeScript",
+    "styling": "Tailwind CSS",
+    "components": "shadcn/ui",
+    "icons": "Lucide React",
+    "charts": "Recharts",
+    "tables": "TanStack Table",
+    "forms": "React Hook Form + Zod",
+    "animations": "Framer Motion",
+    "maps": "React Simple Maps or React Leaflet",
+    "graphs": "React Flow",
+    "state": "Zustand",
+    "data_fetching": "TanStack Query"
+  },
+
+  "backend": {
+    "framework": "FastAPI",
+    "language": "Python",
+    "authentication": "Keycloak (future)",
+    "api_style": "REST API",
+    "websocket": true
+  },
+
+  "database": {
+    "primary": "PostgreSQL",
+    "cache": "Redis"
+  },
+
+  "security": {
+    "authentication": "JWT",
+    "authorization": "RBAC",
+    "password_hashing": "bcrypt"
+  },
+
+  "prototype": {
+    "backend": false,
+    "mock_data": true,
+    "mock_api": "JSON"
+  },
+
+  "deployment": {
+    "frontend": "Vercel",
+    "backend": "Docker",
+    "database": "PostgreSQL"
+  }
+}

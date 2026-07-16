@@ -1,0 +1,478 @@
+{
+  "project": {
+    "name": "tRex Sec",
+    "version": "1.0",
+    "stage": "Prototype",
+    "industry": "Banking Cyber Security",
+    "domain": [
+      "Insider Threat Detection",
+      "Privileged Access Management",
+      "Behavior Analytics",
+      "AI Security",
+      "Risk Based Authentication",
+      "Zero Trust",
+      "Quantum Safe Security"
+    ],
+    "type": "Enterprise Web Application",
+    "target_client": "Bank of Maharashtra",
+    "deployment": [
+      "Cloud",
+      "On-Premise",
+      "Hybrid"
+    ]
+  },
+
+  "vision": {
+    "statement": "Build the smartest AI driven insider threat detection platform capable of identifying malicious behavior before damage occurs.",
+    "goal": [
+      "Detect insider threats in real time.",
+      "Detect privileged account misuse.",
+      "Protect banking infrastructure.",
+      "Reduce fraud.",
+      "Prevent unauthorized access.",
+      "Provide explainable AI decisions.",
+      "Secure credentials using quantum safe cryptography.",
+      "Automate security operations.",
+      "Reduce SOC investigation time."
+    ]
+  },
+
+  "problem_statement": {
+    "description": "Traditional SIEMs generate alerts after incidents occur. Existing monitoring tools rely heavily on predefined rules and static thresholds. Insider threats often bypass traditional defenses because legitimate credentials are used. Banking environments require continuous behavior monitoring, adaptive authentication, AI-driven anomaly detection, privileged access governance, and automated incident response."
+  },
+
+  "objectives": [
+    "Real-time insider threat detection.",
+    "Real-time privileged access monitoring.",
+    "Continuous behavior profiling.",
+    "Risk based authentication.",
+    "AI powered anomaly detection.",
+    "Adaptive security policies.",
+    "Session monitoring.",
+    "Comprehensive audit logging.",
+    "Hardware trust validation.",
+    "Quantum safe credential protection.",
+    "Automated incident response.",
+    "Executive security visibility."
+  ],
+
+  "users": [
+    {
+      "role": "SOC Analyst",
+      "description": "Investigates alerts and incidents."
+    },
+    {
+      "role": "SOC Manager",
+      "description": "Monitors organization security posture."
+    },
+    {
+      "role": "Security Administrator",
+      "description": "Configures platform and security policies."
+    },
+    {
+      "role": "Identity Administrator",
+      "description": "Manages privileged identities."
+    },
+    {
+      "role": "Compliance Officer",
+      "description": "Reviews audit logs and regulatory reports."
+    },
+    {
+      "role": "Risk Officer",
+      "description": "Evaluates enterprise security risks."
+    },
+    {
+      "role": "Bank Employee",
+      "description": "Normal user monitored by platform."
+    },
+    {
+      "role": "Privileged Administrator",
+      "description": "High privilege monitored continuously."
+    },
+    {
+      "role": "Executive",
+      "description": "Views organization security dashboard."
+    }
+  ],
+
+  "project_scope": {
+
+    "included": [
+
+      "User behavior analytics",
+
+      "Privileged access monitoring",
+
+      "Risk scoring",
+
+      "AI anomaly detection",
+
+      "Identity monitoring",
+
+      "Endpoint monitoring",
+
+      "Device fingerprinting",
+
+      "Adaptive authentication",
+
+      "Session recording",
+
+      "Access approval workflow",
+
+      "Policy engine",
+
+      "Alert engine",
+
+      "Threat intelligence",
+
+      "Audit logs",
+
+      "Executive dashboard",
+
+      "Compliance dashboard",
+
+      "Security dashboard",
+
+      "Forensic investigation",
+
+      "Incident management",
+
+      "SOAR automation",
+
+      "PAM integration",
+
+      "SIEM integration",
+
+      "Active Directory integration",
+
+      "LDAP integration",
+
+      "Email notifications",
+
+      "SMS alerts",
+
+      "Mobile notifications",
+
+      "Quantum safe encryption",
+
+      "Immutable logging",
+
+      "Evidence collection"
+
+    ],
+
+    "future_scope": [
+
+      "Blockchain audit ledger",
+
+      "Digital twin simulation",
+
+      "Federated learning",
+
+      "Cross-bank threat intelligence",
+
+      "AI autonomous SOC",
+
+      "Predictive insider resignation analysis",
+
+      "Voice stress analytics",
+
+      "Behavior biometrics",
+
+      "Continuous authentication",
+
+      "Hardware telemetry",
+
+      "Memory forensics",
+
+      "Kernel integrity monitoring",
+
+      "Remote workstation isolation"
+
+    ]
+  },
+
+  "business_goals": [
+
+    "Reduce insider attacks.",
+
+    "Reduce fraud losses.",
+
+    "Reduce privileged misuse.",
+
+    "Reduce incident response time.",
+
+    "Improve regulatory compliance.",
+
+    "Improve customer trust.",
+
+    "Improve operational efficiency.",
+
+    "Reduce manual investigations.",
+
+    "Increase security automation."
+
+  ],
+
+  "success_metrics": {
+
+    "threat_detection_accuracy": ">95%",
+
+    "false_positive_rate": "<5%",
+
+    "mean_time_to_detect": "<60 seconds",
+
+    "mean_time_to_respond": "<2 minutes",
+
+    "risk_score_generation": "<5 seconds",
+
+    "dashboard_load_time": "<2 seconds",
+
+    "system_uptime": "99.99%",
+
+    "api_latency": "<200ms",
+
+    "authentication_time": "<3 seconds"
+
+  },
+
+  "design_principles": [
+
+    "Zero Trust",
+
+    "Least Privilege",
+
+    "Defense in Depth",
+
+    "Privacy by Design",
+
+    "Explainable AI",
+
+    "Secure by Default",
+
+    "Cloud Native",
+
+    "Microservice Architecture",
+
+    "Scalable",
+
+    "High Availability",
+
+    "Fail Safe",
+
+    "Audit First"
+
+  ],
+
+  "core_capabilities": [
+
+    "Monitor",
+
+    "Detect",
+
+    "Analyze",
+
+    "Predict",
+
+    "Authenticate",
+
+    "Authorize",
+
+    "Respond",
+
+    "Investigate",
+
+    "Report",
+
+    "Automate",
+
+    "Learn",
+
+    "Improve"
+
+  ],
+
+  "security_model": {
+
+    "architecture": "Zero Trust",
+
+    "authentication": [
+
+      "Password",
+
+      "MFA",
+
+      "Biometric",
+
+      "Hardware Key",
+
+      "Risk Based Authentication"
+
+    ],
+
+    "authorization": [
+
+      "RBAC",
+
+      "ABAC",
+
+      "Policy Based Access"
+
+    ],
+
+    "encryption": [
+
+      "AES-256",
+
+      "TLS 1.3",
+
+      "ML-KEM",
+
+      "ML-DSA"
+
+    ],
+
+    "logging": [
+
+      "Immutable",
+
+      "Tamper Resistant",
+
+      "Signed",
+
+      "Timestamped"
+
+    ]
+
+  },
+
+  "prototype_features": {
+
+    "phase_1": [
+
+      "Authentication",
+
+      "Dashboard",
+
+      "Alert Center",
+
+      "User Monitoring",
+
+      "Behavior Analytics",
+
+      "Risk Engine",
+
+      "Privileged Access Monitoring",
+
+      "Session Viewer",
+
+      "AI Risk Score",
+
+      "Incident Timeline",
+
+      "Policy Management",
+
+      "Audit Logs"
+
+    ],
+
+    "phase_2": [
+
+      "SOAR",
+
+      "Threat Intelligence",
+
+      "Email Alerts",
+
+      "SMS Alerts",
+
+      "Mobile Dashboard",
+
+      "Quantum Safe Vault",
+
+      "Identity Graph",
+
+      "Executive Dashboard",
+
+      "Compliance Reports"
+
+    ]
+
+  },
+
+  "non_functional_requirements": {
+
+    "availability": "99.99%",
+
+    "horizontal_scaling": true,
+
+    "multi_tenant": true,
+
+    "multi_branch": true,
+
+    "multi_region": true,
+
+    "disaster_recovery": true,
+
+    "backup": "Automatic",
+
+    "auditability": true,
+
+    "accessibility": "WCAG 2.1",
+
+    "responsive": true,
+
+    "offline_support": false
+
+  },
+
+  "prototype_constraints": {
+
+    "users_supported": 5000,
+
+    "simultaneous_sessions": 1000,
+
+    "alerts_per_day": 100000,
+
+    "devices": [
+
+      "Windows",
+
+      "Linux",
+
+      "Android",
+
+      "iOS"
+
+    ],
+
+    "supported_browsers": [
+
+      "Chrome",
+
+      "Edge",
+
+      "Firefox"
+
+    ]
+
+  },
+
+  "future_product_direction": [
+
+    "AI Security Copilot",
+
+    "Digital Risk Twin",
+
+    "Cross Organization Threat Graph",
+
+    "Predictive Insider Intelligence",
+
+    "Quantum Native Identity Platform",
+
+    "Self Healing Security",
+
+    "Fully Autonomous SOC"
+
+  ]
+}

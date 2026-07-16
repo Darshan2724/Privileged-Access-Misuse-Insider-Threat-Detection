@@ -1,0 +1,350 @@
+{
+  "project": {
+    "name": "tRex Sec",
+    "screen": "Behavior Analytics",
+    "version": "1.0",
+    "goal": "Build a Behavior Analytics Center that continuously analyzes employee activities, privileged user actions, endpoint interactions, authentication patterns, and branch-level behavior. The page should help SOC analysts identify suspicious patterns, policy violations, and insider threat indicators using behavioral baselines and anomaly visualization."
+  },
+
+  "important_rules": {
+    "follow_design_system": true,
+    "dark_theme_only": true,
+    "enterprise_design": true,
+    "prototype_with_mock_data": true,
+    "future_ai_ready": true,
+    "unique_layout": true,
+    "focus_on_behavior": true
+  },
+
+  "layout": {
+    "type": "Sidebar + Topbar + Analytics Workspace",
+    "responsive": true,
+    "desktop_first": true
+  },
+
+  "page": {
+    "title": "Behavior Analytics",
+    "subtitle": "Analyze employee and privileged user behavior across the organization."
+  },
+
+  "summary_cards": [
+    {
+      "title": "Users Monitored",
+      "color": "info"
+    },
+    {
+      "title": "Behavior Anomalies",
+      "color": "warning"
+    },
+    {
+      "title": "High Risk Users",
+      "color": "critical"
+    },
+    {
+      "title": "Privileged Activities",
+      "color": "primary"
+    },
+    {
+      "title": "Policy Violations",
+      "color": "warning"
+    },
+    {
+      "title": "Normal Behavior",
+      "color": "success"
+    }
+  ],
+
+  "toolbar": {
+    "global_search": true,
+    "filters": [
+      "Branch",
+      "Department",
+      "Employee",
+      "Role",
+      "Privilege Level",
+      "Risk Level",
+      "Behavior Type",
+      "Date Range"
+    ],
+    "actions": [
+      "Refresh",
+      "Export",
+      "Compare Users",
+      "Reset Filters"
+    ]
+  },
+
+  "widgets": [
+
+    {
+      "title": "Behavior Risk Heatmap",
+      "type": "Heatmap",
+      "description": "Visualize high-risk departments, branches, and users.",
+      "clickAction": "Open related behavior details"
+    },
+
+    {
+      "title": "User Activity Timeline",
+      "type": "Timeline",
+      "show": [
+        "Login",
+        "Logout",
+        "Sensitive File Access",
+        "Database Query",
+        "USB Activity",
+        "Application Launch",
+        "Policy Violation",
+        "Privilege Request"
+      ]
+    },
+
+    {
+      "title": "Behavior Score Distribution",
+      "type": "Bar Chart"
+    },
+
+    {
+      "title": "Behavior Trend",
+      "type": "Area Chart"
+    },
+
+    {
+      "title": "Department Behavior Comparison",
+      "type": "Bar Chart"
+    },
+
+    {
+      "title": "Privileged Activity Overview",
+      "type": "Donut Chart"
+    }
+
+  ],
+
+  "behavior_patterns": {
+
+    "normal": [
+
+      "Office Hour Login",
+
+      "Known Device",
+
+      "Assigned Branch",
+
+      "Normal File Access",
+
+      "Expected Working Hours"
+
+    ],
+
+    "suspicious": [
+
+      "Late Night Login",
+
+      "Weekend Activity",
+
+      "Large File Download",
+
+      "Multiple Failed Logins",
+
+      "Access Outside Department",
+
+      "USB Connected",
+
+      "Multiple Password Reset",
+
+      "Sensitive Database Query",
+
+      "Access Outside Assigned Branch",
+
+      "New Device Login",
+
+      "Repeated Privilege Requests",
+
+      "Policy Violation"
+
+    ]
+
+  },
+
+  "behavior_dashboard": {
+
+    "title": "Behavior Monitoring",
+
+    "table": {
+
+      "columns": [
+
+        "Employee",
+
+        "Department",
+
+        "Branch",
+
+        "Behavior Score",
+
+        "Risk Level",
+
+        "Last Activity",
+
+        "Current Status"
+
+      ],
+
+      "clickAction": "Open Behavior Details"
+
+    }
+
+  },
+
+  "behavior_details_drawer": {
+
+    "enabled": true,
+
+    "position": "Right",
+
+    "type": "Slide Drawer",
+
+    "width": "45%",
+
+    "sections": [
+
+      "Employee Summary",
+
+      "Behavior Timeline",
+
+      "Authentication History",
+
+      "File Access",
+
+      "USB Activity",
+
+      "Privilege Requests",
+
+      "Device Activity",
+
+      "Network Activity",
+
+      "Department Comparison",
+
+      "Recent Alerts",
+
+      "Open Incidents"
+
+    ],
+
+    "quick_actions": [
+
+      "Open User",
+
+      "Open Incident",
+
+      "Open Risk Engine",
+
+      "Open Device",
+
+      "Open Session"
+
+    ]
+
+  },
+
+  "analytics": {
+
+    "department_comparison": true,
+
+    "branch_comparison": true,
+
+    "user_comparison": true,
+
+    "time_based_trends": true,
+
+    "role_based_trends": true
+
+  },
+
+  "charts": [
+
+    "Heatmap",
+
+    "Area Chart",
+
+    "Bar Chart",
+
+    "Timeline",
+
+    "Donut Chart",
+
+    "Risk Matrix"
+
+  ],
+
+  "interactions": {
+
+    "click_user": "Open User",
+
+    "click_branch": "Open Branch Dashboard",
+
+    "click_alert": "Open Alert",
+
+    "click_incident": "Open Incident",
+
+    "click_device": "Open Device",
+
+    "click_chart": "Filter Dashboard"
+
+  },
+
+  "prototype": {
+
+    "mock_data": true,
+
+    "simulate_behavior": true,
+
+    "simulate_user_activity": true,
+
+    "simulate_privileged_activity": true,
+
+    "auto_refresh": true
+
+  },
+
+  "future_features": [
+
+    "AI Behavior Baseline",
+
+    "Behavior Prediction",
+
+    "Insider Threat Prediction",
+
+    "Explainable AI",
+
+    "Continuous Authentication",
+
+    "Behavior Biometrics",
+
+    "Cross Branch Behavior Analysis"
+
+  ],
+
+  "design_guidelines": [
+
+    "Follow project Design System.",
+
+    "Avoid generic BI dashboard appearance.",
+
+    "Focus on human behavior rather than raw logs.",
+
+    "Heatmap should be the visual centerpiece.",
+
+    "Every visualization should be interactive.",
+
+    "Support loading, empty and error states.",
+
+    "Maintain consistent spacing and typography.",
+
+    "Use Lucide icons.",
+
+    "Support smooth animations below 200ms."
+
+  ]
+}
