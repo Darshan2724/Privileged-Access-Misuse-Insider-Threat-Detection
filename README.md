@@ -90,8 +90,6 @@ You can log in to the platform using any of the built-in roles. Some examples in
 
 ##  Deployment (Production)
 
-The app is entirely frontend-driven and uses mock data with session storage. It can be hosted for free on platforms like **Vercel**, **Netlify**, or **GitHub Pages**.
-
 To create a production build manually:
 ```bash
 npm run build
