@@ -4,7 +4,7 @@
 
 ---
 
-## 🌟 Features
+##  Features
 
 - **Role-Based Access Control (RBAC):** 10 distinct roles including Super Admin, SOC Analyst, Compliance Officer, and Bank Employee, each with tailored views and access rights.
 - **Live Threat Monitoring:** Real-time dashboards visualizing critical alerts, high-risk users, and privileged sessions across a geographic map.
@@ -88,7 +88,7 @@ You can log in to the platform using any of the built-in roles. Some examples in
 
 *(A full list of roles and credentials can be provided or deduced from `src/App.tsx`)*
 
-## 📦 Deployment (Production)
+##  Deployment (Production)
 
 The app is entirely frontend-driven and uses mock data with session storage. It can be hosted for free on platforms like **Vercel**, **Netlify**, or **GitHub Pages**.
 
@@ -98,10 +98,10 @@ npm run build
 ```
 The compiled assets will be generated in the `dist` folder, ready to be served by any static web server.
 
-## 🤝 Contributing
+##  Contributing
 
 Contributions, issues, and feature requests are welcome. Feel free to check the issues page if you want to contribute.
 
-## 📄 License
+##  License
 
 This project is licensed under the MIT License.
